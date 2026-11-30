@@ -1,30 +1,34 @@
+const coursesUrl = "https://www.aptechwhitefield.com/courses";
+
 const images = {
-  hero: "/assets/blog-images/best-it-course-after-bsc/best-it-course-after-bsc-guide.webp",
+  scienceGraduate:
+    "/assets/blog-images/best-it-course-after-bsc/bsc-graduate-exploring-it-career.png",
+  learningPaths:
+    "/assets/blog-images/best-it-course-after-bsc/it-courses-after-bsc-learning-paths.png",
   dataScience:
-    "/assets/blog-images/best-it-course-after-bsc/data-science-analytics-after-bsc.webp",
-  python:
-    "/assets/blog-images/best-it-course-after-bsc/python-programming-after-bsc.webp",
-  fullStack:
-    "/assets/blog-images/best-it-course-after-bsc/full-stack-development-after-bsc.webp",
-  roadmap:
-    "/assets/blog-images/best-it-course-after-bsc/bsc-graduate-it-career-roadmap.webp",
+    "/assets/blog-images/best-it-course-after-bsc/data-science-learning-process-bsc-graduates.png",
+  courseSyllabus:
+    "/assets/blog-images/best-it-course-after-bsc/bsc-graduate-reviewing-it-course-syllabus.png",
+  practicalProject:
+    "/assets/blog-images/best-it-course-after-bsc/bsc-graduate-data-project-portfolio.png",
 };
 
 function ArticleImage({
   src,
   alt,
-  loading = "lazy",
+  title,
 }: {
   src: string;
   alt: string;
-  loading?: "eager" | "lazy";
+  title: string;
 }) {
   return (
     <figure className="my-8">
       <img
         src={src}
         alt={alt}
-        loading={loading}
+        title={title}
+        loading="lazy"
         className="h-auto w-full rounded-xl"
       />
     </figure>
@@ -34,217 +38,384 @@ function ArticleImage({
 export default function BestItCourseAfterBscArticle() {
   return (
     <article className="blog-article max-w-none text-slate-700">
+      {/* <h2>Introduction</h2> */}
       <ArticleImage
-        src={images.hero}
-        alt="BSc graduate exploring IT courses and technology skills"
-        loading="eager"
+        src={images.scienceGraduate}
+        alt="BSc graduate learning programming and exploring technology career options in a computer lab."
+        title="From Science Education to Technology Skills"
       />
 
       <p>
-        Completing a Bachelor of Science (BSc) degree can open opportunities in
-        scientific research, education, laboratory work and several other
-        professional fields. However, as technology becomes part of almost every
-        industry, many BSc graduates are also considering careers in Information
-        Technology (IT).
+        Completing a Bachelor of Science degree gives you a foundation in
+        subjects such as mathematics, physics, chemistry, computer science,
+        statistics and life sciences. However, after graduation, you may start
+        thinking about how to apply your academic knowledge in a professional
+        environment.
       </p>
 
       <p>
-        If you have completed your degree and want to enter the technology
-        industry, you may be wondering:{" "}
-        <a
-          href="https://www.aptechwhitefield.com/courses?utm_source=website&utm_medium=blog&utm_campaign=organic"
-          style={{
-            color: "#2463eb",
-            fontWeight: 700,
-            textDecoration: "underline",
-          }}
-        >
-          What is the best IT course after BSc?
-        </a>{" "}
-        Should you learn Python, Data Science, Data Analytics, Artificial
-        Intelligence or software development?
+        If you are interested in technology, the IT industry offers several
+        learning paths to explore. Depending on your interests, you could
+        develop skills in programming, data analytics, data science, artificial
+        intelligence, full stack development or cloud computing.
       </p>
 
       <p>
-        The right course depends on your BSc specialisation, interests and
-        career goals. Whether you studied Computer Science, Mathematics,
-        Physics, Chemistry, Statistics or another science subject, learning
-        relevant technical skills can help you explore different
-        technology-related career paths.
+        The challenge is choosing a course that matches your educational
+        background and career goals. A BSc Computer Science graduate may already
+        understand programming fundamentals, while a graduate from another
+        science discipline may need to begin with basic computer and coding
+        concepts.
       </p>
 
       <p>
-        This guide explains the{" "}
-        <a
-          href="https://www.aptechwhitefield.com/schools-colleges?utm_source=website&utm_medium=backlink&utm_campaign=organic"
-          style={{
-            color: "#2463eb",
-            fontWeight: 700,
-            textDecoration: "underline",
-          }}
-        >
-          best IT course after BSc
-        </a>
-        , important technical skills, possible career opportunities and how to
-        choose a suitable learning programme.
-      </p>
-
-      <h2>Why Should BSc Graduates Consider IT Courses?</h2>
-
-      <p>
-        Science graduates often develop analytical thinking, logical reasoning,
-        research abilities and problem-solving skills during their education.
-        These skills can also be useful when learning technology.
+        Before deciding on the{" "}
+        <strong>
+          <a
+            href="https://www.aptechwhitefield.com/blogs?utm_source=website&utm_medium=blog&utm_campaign=organic"
+            className="font-semibold text-blue-700 underline"
+          >
+            best it course after bsc
+          </a>
+        </strong>
+        , consider what you enjoy learning, which skills you want to develop and
+        the type of work you would like to pursue. This guide explains different
+        technology learning paths and what to consider before enrolling.
       </p>
 
       <p>
-        Today, organisations use software, databases, analytics platforms and
-        automation tools to manage their operations. This creates opportunities
-        for people who can understand technology and apply it to practical
-        business problems.
+        The{" "}
+        <strong>
+          <a
+            href="https://www.aptechwhitefield.com/blogs?utm_source=website&utm_medium=blog&utm_campaign=organic"
+            className="font-semibold text-blue-700 underline"
+          >
+            best it course after bsc
+          </a>
+        </strong>{" "}
+        depends on your specialisation, interests and existing technical
+        knowledge. Science graduates can explore Python Programming, Data
+        Analytics, Data Science, AI and Machine Learning, or Full Stack
+        Development. Compare course eligibility, syllabus, practical projects
+        and duration before choosing a programme that supports your learning
+        goals.
       </p>
 
+      <h2>1. Why Should BSc Graduates Consider Learning IT Skills?</h2>
+
       <p>
-        Here are some reasons to consider{" "}
-        <a
-          href="https://www.aptechwhitefield.com/courses?utm_source=website&utm_medium=blog&utm_campaign=organic"
-          style={{
-            color: "#2463eb",
-            fontWeight: 700,
-            textDecoration: "underline",
-          }}
-        >
-          IT courses for BSc graduates
-        </a>
-        :
+        A science degree can develop useful abilities such as logical thinking,
+        observation, mathematical reasoning, research and problem-solving. These
+        skills can provide a starting point for learning different areas of
+        technology.
       </p>
-      <table>
-        <thead>
-          <tr>
-            <th>Your interest</th>
-            <th>Course to explore</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Working with data and statistics</td>
-            <td>Data Science</td>
-          </tr>
-          <tr>
-            <td>Analysing business information</td>
-            <td>Data Analytics</td>
-          </tr>
-          <tr>
-            <td>Learning programming</td>
-            <td>Python Programming</td>
-          </tr>
-          <tr>
-            <td>Building websites and applications</td>
-            <td>Full Stack Development</td>
-          </tr>
-          <tr>
-            <td>Exploring intelligent technologies</td>
-            <td>AI and Machine Learning</td>
-          </tr>
-          <tr>
-            <td>Creating reports and dashboards</td>
-            <td>Power BI and Data Visualisation</td>
-          </tr>
-        </tbody>
-      </table>
+
+      <p>For example:</p>
 
       <ul>
         <li>
-          <strong>Develop technical knowledge:</strong> Learn programming
-          languages, software tools and technology concepts.
+          Mathematics graduates may enjoy statistics, data analysis and
+          programming.
         </li>
         <li>
-          <strong>Explore different industries:</strong> Technology skills are
-          used in finance, healthcare, education, retail and many other sectors.
+          Physics graduates may be interested in computational problem-solving
+          and data modelling.
         </li>
         <li>
-          <strong>Build practical abilities:</strong> Work on coding exercises,
-          dashboards, applications and real-world projects.
+          Chemistry graduates may explore data handling, automation and
+          analytical tools.
         </li>
         <li>
-          <strong>Combine science and technology:</strong> Apply analytical and
-          mathematical knowledge to data-related and technical tasks.
+          Biology graduates may be interested in data analysis and technology
+          applications in research.
         </li>
         <li>
-          <strong>Expand career options:</strong> Explore roles in software
-          development, data analytics, programming and other technology areas.
+          Computer Science graduates may want to strengthen their programming
+          and software development knowledge.
         </li>
       </ul>
 
       <p>
-        A BSc degree can provide a useful academic foundation, but developing
-        practical technical skills is important when preparing for IT-related
-        roles.
+        Your degree does not have to determine your entire career direction. You
+        can build additional technical skills through structured learning and
+        regular practice.
       </p>
-
-      <h2>What Is the Best IT Course After BSc?</h2>
 
       <p>
-        There is no single course that suits every science graduate. Your
-        specialisation and interests should guide your decision. Consider these
-        options:
+        However, it is important to understand that different IT roles have
+        different requirements. A short introductory course may help you
+        understand a subject, but advanced technical positions usually require
+        deeper knowledge and practical experience.
       </p>
 
+      <h2>2. Which IT Courses Can You Explore After BSc?</h2>
+      <ArticleImage
+        src={images.learningPaths}
+        alt="Six IT learning paths for BSc graduates including Python, Data Analytics, Data Science, AI and Machine Learning, Full Stack Development and Cloud Computing."
+        title="IT Learning Options After BSc"
+      />
+
+      <p>
+        There is no single course that suits every science graduate. Your choice
+        should depend on your subject background, technical experience and
+        interests.
+      </p>
+
+      <p>Here are some learning paths worth exploring.</p>
+
+      <h3>A. Python Programming</h3>
+
+      <p>
+        Python is a programming language used in application development,
+        automation, data processing and other technical areas.
+      </p>
+
+      <p>
+        It can be a suitable starting point for graduates who want to understand
+        coding and develop programming fundamentals.
+      </p>
+
+      <p>Topics to learn:</p>
+
+      <ul>
+        <li>Variables and data types.</li>
+        <li>Conditional statements and loops.</li>
+        <li>Functions and modules.</li>
+        <li>Data structures.</li>
+        <li>File handling.</li>
+        <li>Basic database integration.</li>
+        <li>Simple programming projects.</li>
+      </ul>
+
+      <p>
+        Possible career directions: Python Application Programmer, Junior Python
+        Developer and automation-related roles, depending on additional skills
+        and experience.
+      </p>
+
+      <h3>B. Data Analytics</h3>
+
+      <p>
+        Data Analytics involves examining information, identifying patterns and
+        presenting findings that can support business decisions.
+      </p>
+
+      <p>
+        This path may interest graduates who enjoy working with numbers,
+        reports, spreadsheets and structured information.
+      </p>
+
+      <p>Topics to learn:</p>
+
+      <ul>
+        <li>Excel and spreadsheet analysis.</li>
+        <li>SQL fundamentals.</li>
+        <li>Data cleaning.</li>
+        <li>Data interpretation.</li>
+        <li>Data visualisation.</li>
+        <li>Dashboard development.</li>
+      </ul>
+
+      <p>
+        Possible career directions: Data Analyst, Reporting Analyst and Business
+        Intelligence-related roles.
+      </p>
+
+      <h3>C. Data Science</h3>
+
+      <p>
+        Data Science combines programming, statistics, data preparation and
+        analytical techniques to study information and develop models.
+      </p>
+
+      <p>
+        It may be suitable for graduates who enjoy mathematics, logical
+        reasoning and working with datasets.
+      </p>
+
+      <p>Topics to learn:</p>
+
+      <ul>
+        <li>Python programming.</li>
+        <li>Statistics and probability.</li>
+        <li>Data preparation.</li>
+        <li>Exploratory data analysis.</li>
+        <li>Data visualisation.</li>
+        <li>Machine learning fundamentals.</li>
+        <li>Model evaluation.</li>
+      </ul>
+
+      <p>
+        Possible career directions: Data Analyst, Junior Data Scientist and
+        other data-related roles, depending on the course, practical experience
+        and technical knowledge.
+      </p>
+
+      <h3>D. Artificial Intelligence and Machine Learning</h3>
+
+      <p>
+        Artificial Intelligence and Machine Learning focus on developing systems
+        that can identify patterns, learn from data and support automated tasks.
+      </p>
+
+      <p>
+        This area may interest science graduates who enjoy mathematics,
+        programming and problem-solving.
+      </p>
+
+      <p>Topics to explore:</p>
+
+      <ul>
+        <li>Python fundamentals.</li>
+        <li>Statistics and probability.</li>
+        <li>Machine learning concepts.</li>
+        <li>Data preparation.</li>
+        <li>Model training and evaluation.</li>
+        <li>Deep learning fundamentals.</li>
+        <li>Natural Language Processing.</li>
+      </ul>
+
+      <p>
+        Possible career directions: AI Developer, Machine Learning Engineer and
+        other AI-related roles. These generally require substantial technical
+        knowledge and practical experience.
+      </p>
+
+      <h3>E. Full Stack Development</h3>
+
+      <p>
+        Full Stack Development focuses on creating web applications by working
+        with both front-end and back-end technologies.
+      </p>
+
+      <p>
+        It may suit graduates who enjoy coding, designing application
+        functionality and building digital products.
+      </p>
+
+      <p>Topics to learn:</p>
+
+      <ul>
+        <li>HTML and CSS.</li>
+        <li>JavaScript.</li>
+        <li>Front-end development.</li>
+        <li>Back-end programming.</li>
+        <li>Databases.</li>
+        <li>Application development.</li>
+        <li>Testing and deployment fundamentals.</li>
+      </ul>
+
+      <p>
+        Possible career directions: Front-End Developer, Back-End Developer and
+        Full Stack Developer, depending on the skills developed.
+      </p>
+
+      <h3>F. Cloud Computing</h3>
+
+      <p>
+        Cloud Computing involves using remote computing infrastructure and
+        services to store information, run applications and manage digital
+        resources.
+      </p>
+
+      <p>
+        This path may interest graduates who want to understand infrastructure,
+        networking and application environments.
+      </p>
+
+      <p>Topics to explore:</p>
+
+      <ul>
+        <li>Cloud computing fundamentals.</li>
+        <li>Computing and storage services.</li>
+        <li>Networking basics.</li>
+        <li>Identity and access management.</li>
+        <li>Cloud deployment concepts.</li>
+        <li>Infrastructure fundamentals.</li>
+      </ul>
+
+      <p>
+        Possible career directions: Cloud Support Associate and entry-level
+        cloud or infrastructure support roles, depending on practical
+        experience.
+      </p>
+
+      <h3>Course comparison for BSc graduates</h3>
+
       <div className="my-8 overflow-x-auto">
-        <table className="w-full border-collapse text-sm">
+        <table className="w-full border-collapse text-[18px]">
           <thead>
             <tr className="bg-slate-100">
               <th scope="col" className="border border-slate-200 p-3 text-left">
-                Your interest
+                Learning Path
               </th>
               <th scope="col" className="border border-slate-200 p-3 text-left">
-                Course to explore
+                Main Focus
+              </th>
+              <th scope="col" className="border border-slate-200 p-3 text-left">
+                Useful Starting Knowledge
               </th>
             </tr>
           </thead>
           <tbody>
             <tr>
               <td className="border border-slate-200 p-3">
-                Working with data and statistics
-              </td>
-              <td className="border border-slate-200 p-3">Data Science</td>
-            </tr>
-            <tr>
-              <td className="border border-slate-200 p-3">
-                Analysing business information
-              </td>
-              <td className="border border-slate-200 p-3">Data Analytics</td>
-            </tr>
-            <tr>
-              <td className="border border-slate-200 p-3">
-                Learning programming
-              </td>
-              <td className="border border-slate-200 p-3">
                 Python Programming
               </td>
-            </tr>
-            <tr>
               <td className="border border-slate-200 p-3">
-                Building websites and applications
+                Coding and application logic
               </td>
               <td className="border border-slate-200 p-3">
-                Full Stack Development
+                Basic computer knowledge
               </td>
             </tr>
             <tr>
+              <td className="border border-slate-200 p-3">Data Analytics</td>
               <td className="border border-slate-200 p-3">
-                Exploring intelligent technologies
+                Reports, data interpretation and dashboards
               </td>
+              <td className="border border-slate-200 p-3">
+                Mathematics and spreadsheet familiarity
+              </td>
+            </tr>
+            <tr>
+              <td className="border border-slate-200 p-3">Data Science</td>
+              <td className="border border-slate-200 p-3">
+                Statistics, programming and data modelling
+              </td>
+              <td className="border border-slate-200 p-3">
+                Mathematics and logical reasoning
+              </td>
+            </tr>
+            <tr>
               <td className="border border-slate-200 p-3">
                 AI and Machine Learning
               </td>
+              <td className="border border-slate-200 p-3">
+                Intelligent systems and predictive models
+              </td>
+              <td className="border border-slate-200 p-3">
+                Programming and mathematics
+              </td>
             </tr>
             <tr>
               <td className="border border-slate-200 p-3">
-                Creating reports and dashboards
+                Full Stack Development
               </td>
               <td className="border border-slate-200 p-3">
-                Power BI and Data Visualisation
+                Website and application development
+              </td>
+              <td className="border border-slate-200 p-3">
+                Computer fundamentals and coding interest
+              </td>
+            </tr>
+            <tr>
+              <td className="border border-slate-200 p-3">Cloud Computing</td>
+              <td className="border border-slate-200 p-3">
+                Computing infrastructure and cloud services
+              </td>
+              <td className="border border-slate-200 p-3">
+                Computer and networking fundamentals
               </td>
             </tr>
           </tbody>
@@ -252,516 +423,600 @@ export default function BestItCourseAfterBscArticle() {
       </div>
 
       <p>
-        If you are new to programming, start with foundational concepts before
-        moving into advanced subjects. A structured learning path can help you
-        develop the required skills step by step.
+        The table is a starting guide. Review each programme&apos;s actual
+        syllabus and eligibility requirements before enrolling.
       </p>
 
-      <h2>1. Data Science: Work with Data and Discover Patterns</h2>
-
+      <h2>3. Can Non-IT Graduates Learn Data Science?</h2>
       <ArticleImage
         src={images.dataScience}
-        alt="Graduate analysing datasets, charts and visual reports"
+        alt="Data Science learning process showing dataset preparation, analysis, visualisation and machine learning."
+        title="Understanding the Data Science Workflow"
       />
 
       <p>
-        Data Science is an option worth exploring if you enjoy mathematics,
-        statistics, research and analytical problem-solving.
+        Yes. A graduate does not necessarily need a Computer Science degree to
+        begin learning Data Science. However, the learning process requires
+        preparation in programming, mathematics, statistics and data handling.
       </p>
 
       <p>
-        Businesses generate large amounts of information through transactions,
-        customer interactions, websites and business operations. Data Science
-        uses programming, statistics and analytical methods to understand this
-        information and identify useful patterns.
+        If you have completed a BSc in a subject other than Computer Science,
+        you can begin by strengthening the foundations needed for data-related
+        work.
       </p>
 
-      <p>Important skills to learn include:</p>
+      <h3>Start with mathematics and statistics</h3>
+
+      <p>
+        Mathematical reasoning and statistics are useful for understanding
+        datasets, relationships between variables and analytical results.
+      </p>
+
+      <p>You can begin with:</p>
 
       <ul>
-        <li>
-          <strong>Python programming:</strong> Used for data processing,
-          analysis and automation.
-        </li>
-        <li>
-          <strong>Statistics:</strong> Helps understand data distributions,
-          relationships and patterns.
-        </li>
-        <li>
-          <strong>SQL:</strong> Used to retrieve and manage information in
-          databases.
-        </li>
-        <li>
-          <strong>Data visualisation:</strong> Helps communicate findings
-          through charts and graphs.
-        </li>
-        <li>
-          <strong>Machine Learning:</strong> Introduces methods that allow
-          computers to identify patterns and make predictions.
-        </li>
+        <li>Basic algebra.</li>
+        <li>Descriptive statistics.</li>
+        <li>Probability.</li>
+        <li>Mean, median and mode.</li>
+        <li>Understanding charts and distributions.</li>
       </ul>
 
       <p>
-        For example, a graduate with a Mathematics or Statistics background may
-        find the analytical concepts interesting, while a Computer Science
-        graduate may already have some programming familiarity.
+        Your previous science education may already provide some familiarity
+        with these concepts.
       </p>
 
+      <h3>Learn Python programming</h3>
+
       <p>
-        Possible career paths include Junior Data Analyst, Data Science Trainee
-        and other data-related roles, depending on your skills and experience.
+        Python is commonly used in data-related learning. Begin with basic
+        programming concepts before moving to libraries and more advanced
+        techniques.
       </p>
 
-      <h2>2. Data Analytics: Turn Information into Business Insights</h2>
+      <p>Practise writing small programs and working with simple datasets.</p>
+
+      <h3>Understand data handling</h3>
 
       <p>
-        Data Analytics may suit BSc graduates who enjoy working with numbers,
-        identifying trends and solving problems using information.
-      </p>
-
-      <p>
-        Companies use analytics to understand sales performance, customer
-        behaviour, operational efficiency and business results. A data analytics
-        learning path may include:
+        Data Science involves preparing and examining information before drawing
+        conclusions. Learn how to:
       </p>
 
       <ul>
-        <li>
-          <strong>Advanced Excel:</strong> For calculations, data organisation
-          and reporting.
-        </li>
-        <li>
-          <strong>SQL:</strong> For retrieving information from databases.
-        </li>
-        <li>
-          <strong>Power BI:</strong> For creating interactive dashboards.
-        </li>
-        <li>
-          <strong>Data cleaning:</strong> For preparing information for
-          analysis.
-        </li>
-        <li>
-          <strong>Data visualisation:</strong> For presenting findings clearly.
-        </li>
+        <li>Organise datasets.</li>
+        <li>Identify missing values.</li>
+        <li>Clean inconsistent information.</li>
+        <li>Explore patterns.</li>
+        <li>Present information using charts.</li>
+      </ul>
+
+      <h3>Explore machine learning fundamentals</h3>
+
+      <p>
+        Once you understand programming and data preparation, you can begin
+        studying introductory machine learning concepts.
+      </p>
+
+      <p>
+        Start by understanding what a model does, how it learns from data and
+        why evaluation is important. Avoid jumping directly into advanced
+        algorithms without understanding the fundamentals.
+      </p>
+
+      <h3>A beginner learning sequence</h3>
+
+      <div className="my-8 overflow-x-auto">
+        <table className="w-full border-collapse text-[18px]">
+          <thead>
+            <tr className="bg-slate-100">
+              <th scope="col" className="border border-slate-200 p-3 text-left">
+                Stage
+              </th>
+              <th scope="col" className="border border-slate-200 p-3 text-left">
+                What to Learn
+              </th>
+              <th scope="col" className="border border-slate-200 p-3 text-left">
+                Practice Activity
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td className="border border-slate-200 p-3">1</td>
+              <td className="border border-slate-200 p-3">
+                Mathematics and statistics
+              </td>
+              <td className="border border-slate-200 p-3">
+                Solve basic statistical exercises
+              </td>
+            </tr>
+            <tr>
+              <td className="border border-slate-200 p-3">2</td>
+              <td className="border border-slate-200 p-3">
+                Python fundamentals
+              </td>
+              <td className="border border-slate-200 p-3">
+                Write small programs
+              </td>
+            </tr>
+            <tr>
+              <td className="border border-slate-200 p-3">3</td>
+              <td className="border border-slate-200 p-3">Data handling</td>
+              <td className="border border-slate-200 p-3">
+                Clean a sample dataset
+              </td>
+            </tr>
+            <tr>
+              <td className="border border-slate-200 p-3">4</td>
+              <td className="border border-slate-200 p-3">
+                Data visualisation
+              </td>
+              <td className="border border-slate-200 p-3">
+                Create charts and graphs
+              </td>
+            </tr>
+            <tr>
+              <td className="border border-slate-200 p-3">5</td>
+              <td className="border border-slate-200 p-3">
+                Machine learning basics
+              </td>
+              <td className="border border-slate-200 p-3">
+                Explore a simple model
+              </td>
+            </tr>
+            <tr>
+              <td className="border border-slate-200 p-3">6</td>
+              <td className="border border-slate-200 p-3">Practical project</td>
+              <td className="border border-slate-200 p-3">
+                Complete a small data analysis project
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>
+        Therefore, <strong>can non it graduate learn data science</strong> is a
+        reasonable question for graduates from different academic backgrounds.
+        The answer is yes, provided they are prepared to build the required
+        foundations and practise consistently.
+      </p>
+
+      <h2>
+        4. How to Choose the Right Course Based on Your BSc Specialisation
+      </h2>
+
+      <p>
+        Your BSc subject can help you identify which technology topics may
+        interest you. However, it should not restrict your choices.
+      </p>
+
+      <p>Consider these examples:</p>
+
+      <h3>BSc Mathematics</h3>
+
+      <p>
+        If you enjoy calculations, statistics and logical reasoning, explore:
+      </p>
+
+      <ul>
+        <li>Data Analytics.</li>
+        <li>Data Science.</li>
+        <li>Python Programming.</li>
+        <li>AI and Machine Learning fundamentals.</li>
+      </ul>
+
+      <h3>BSc Physics</h3>
+
+      <p>
+        If you enjoy analytical problem-solving and mathematical concepts,
+        consider exploring:
+      </p>
+
+      <ul>
+        <li>Python Programming.</li>
+        <li>Data Science.</li>
+        <li>Data Analytics.</li>
+        <li>AI and Machine Learning fundamentals.</li>
+      </ul>
+
+      <h3>BSc Chemistry</h3>
+
+      <p>
+        If you are interested in working with structured information and
+        analytical methods, explore:
+      </p>
+
+      <ul>
+        <li>Data Analytics.</li>
+        <li>Python Programming.</li>
+        <li>Data Science fundamentals.</li>
+      </ul>
+
+      <h3>BSc Biology or Life Sciences</h3>
+
+      <p>
+        If you are interested in research data, observation and analytical work,
+        consider:
+      </p>
+
+      <ul>
+        <li>Data Analytics.</li>
+        <li>Python Programming.</li>
+        <li>Data Science fundamentals.</li>
+      </ul>
+
+      <h3>BSc Computer Science</h3>
+
+      <p>
+        If you already have some programming or computer knowledge, you may want
+        to build on it through:
+      </p>
+
+      <ul>
+        <li>Full Stack Development.</li>
+        <li>Python Programming.</li>
+        <li>Data Science.</li>
+        <li>AI and Machine Learning.</li>
+        <li>Cloud Computing.</li>
       </ul>
 
       <p>
-        For example, a graduate can practise analysing a sample sales dataset,
-        identifying monthly trends and creating a dashboard to communicate the
-        results.
+        These are possible areas to investigate, not fixed career
+        recommendations. Your interest, existing knowledge and course
+        prerequisites should guide your decision.
       </p>
 
-      <p>
-        Learning these tools can help you explore roles such as Data Analyst,
-        Reporting Analyst and Business Intelligence Analyst. Actual job
-        requirements vary between employers.
-      </p>
-
-      <h2>3. Python Programming: Build a Foundation in Coding</h2>
-
+      <h2>5. What Should You Check Before Enrolling in an IT Course?</h2>
       <ArticleImage
-        src={images.python}
-        alt="BSc graduate learning Python programming on a laptop"
+        src={images.courseSyllabus}
+        alt="BSc graduate reviewing IT course eligibility, curriculum and practical learning details with a counsellor."
+        title="Reviewing Your IT Course Options"
       />
 
       <p>
-        Python is a widely used programming language across areas such as data
-        analysis, automation, web development and Artificial Intelligence.
+        Choosing a programme is an important step. Before enrolling, review the
+        course details rather than relying only on its title.
       </p>
 
-      <p>
-        For BSc graduates who want to strengthen their programming knowledge{" "}
-        <a
-          href="https://www.aptechwhitefield.com/courses?utm_source=website&utm_medium=blog&utm_campaign=organic"
-          style={{
-            color: "#2463eb",
-            fontWeight: 700,
-            textDecoration: "underline",
-          }}
-        >
-          python developer salary in bangalore for freshers
-        </a>
-        : Python can be a useful starting point.
-      </p>
-
-      <p>Important beginner topics include:</p>
-
-      <ul>
-        <li>Variables and data types</li>
-        <li>Conditional statements</li>
-        <li>Loops</li>
-        <li>Functions</li>
-        <li>Lists and dictionaries</li>
-        <li>File handling</li>
-        <li>Basic problem-solving</li>
-      </ul>
-
-      <p>
-        After learning the fundamentals, you can practise by creating simple
-        programmes and working with small datasets.
-      </p>
-
-      <p>
-        Python can also provide a foundation for exploring specialised areas
-        such as Data Science and Machine Learning.
-      </p>
-
-      <h2>4. Full Stack Development: Learn to Build Web Applications</h2>
-
-      <p>
-        If you are interested in creating websites and applications, Full Stack
-        Development is another option to consider.
-      </p>
-
-      <p>
-        Full Stack Development involves working with both the frontend and
-        backend components of an application. The frontend is the part users
-        interact with, while the backend handles application logic, data
-        processing and communication with databases.
-      </p>
-
-      <ArticleImage
-        src={images.fullStack}
-        alt="Graduate learning full stack web development using a computer"
-      />
-
-      <p>Important learning areas include:</p>
+      <h3>Course selection checklist</h3>
 
       <ul>
         <li>
-          <strong>HTML:</strong> Structures webpage content.
+          <strong>Course syllabus:</strong> Does it cover the skills you want to
+          learn?
         </li>
         <li>
-          <strong>CSS:</strong> Controls webpage design and layout.
+          <strong>Eligibility:</strong> Is the programme suitable for your
+          degree and current knowledge?
         </li>
         <li>
-          <strong>JavaScript:</strong> Adds interactive features.
+          <strong>Prerequisites:</strong> Do you need programming, mathematics
+          or networking fundamentals?
         </li>
         <li>
-          <strong>Backend programming:</strong> Handles server-side application
-          functionality.
+          <strong>Practical assignments:</strong> Does the course include
+          exercises and projects?
         </li>
         <li>
-          <strong>Database management:</strong> Stores and manages application
-          information.
+          <strong>Course duration:</strong> Can you manage the schedule?
         </li>
         <li>
-          <strong>Development projects:</strong> Help you understand how
-          different components work together.
+          <strong>Learning format:</strong> Are classroom or online options
+          available?
+        </li>
+        <li>
+          <strong>Trainer guidance:</strong> Is there support when you need help
+          understanding a topic?
+        </li>
+        <li>
+          <strong>Career support:</strong> What resume, interview or placement
+          assistance is available?
+        </li>
+        <li>
+          <strong>Fees and terms:</strong> Are the course fees and payment
+          conditions clearly explained?
         </li>
       </ul>
 
-      <p>
-        BSc graduates interested in programming and application development can
-        explore this learning path by starting with web development
-        fundamentals. Possible career paths include Junior Web Developer,
-        Frontend Developer and Full Stack Developer, depending on technical
-        proficiency and project experience.
-      </p>
-
-      <h2>5. Artificial Intelligence and Machine Learning</h2>
-
-      <p>
-        Artificial Intelligence (AI) and Machine Learning are increasingly used
-        in business operations, automation, customer support, data analysis and
-        other applications. If you are interested in emerging technology,
-        learning AI concepts can be a useful starting point.
-      </p>
-
-      <p>
-        To study AI and Machine Learning in greater depth, develop knowledge of:
-      </p>
-
-      <ul>
-        <li>Python programming</li>
-        <li>Mathematics and statistics</li>
-        <li>Data handling</li>
-        <li>Machine learning fundamentals</li>
-        <li>Algorithms and problem-solving</li>
-        <li>Practical project development</li>
-      </ul>
-
-      <p>
-        BSc graduates with an interest in Mathematics, Statistics or Computer
-        Science may find some of these subjects familiar. However, practical
-        programming and specialised training are still important. Start with the
-        fundamentals and gradually move towards more advanced concepts.
-      </p>
-
-      <h2>Which IT Course Is Suitable for Different BSc Specialisations?</h2>
-
-      <p>
-        Your BSc subject can help you identify a suitable starting point.
-        However, your interests and learning goals are equally important.
-      </p>
-
-      <table>
-        <thead>
-          <tr>
-            <th>BSc specialisation</th>
-            <th>Technology learning paths to explore</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>BSc Computer Science</td>
-            <td>Python, Full Stack Development, Data Science</td>
-          </tr>
-          <tr>
-            <td>BSc Mathematics</td>
-            <td>Data Analytics, Data Science, Python</td>
-          </tr>
-          <tr>
-            <td>BSc Statistics</td>
-            <td>Data Analytics, Data Science, SQL</td>
-          </tr>
-          <tr>
-            <td>BSc Physics</td>
-            <td>Python, Data Analytics, programming</td>
-          </tr>
-          <tr>
-            <td>BSc Chemistry</td>
-            <td>Data Analytics, Python, scientific data handling</td>
-          </tr>
-          <tr>
-            <td>Other BSc streams</td>
-            <td>
-              Computer fundamentals, Excel, Python and beginner-friendly IT
-              courses
-            </td>
-          </tr>
-        </tbody>
-      </table>
-
-      <p>
-        These are suggested learning directions, not fixed eligibility rules.
-        Check the prerequisites of each programme before enrolling.
-      </p>
-
-      <h2>Career Options After Completing IT Courses</h2>
-
-      <p>
-        Learning technology skills can help BSc graduates explore different
-        roles. Your opportunities will depend on your technical knowledge,
-        practical projects, communication skills and employer requirements.
-      </p>
-
-      <table>
-        <thead>
-          <tr>
-            <th>Career option</th>
-            <th>Skills to develop</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Junior Data Analyst</td>
-            <td>Excel, SQL and Power BI</td>
-          </tr>
-          <tr>
-            <td>Python Developer Trainee</td>
-            <td>Python and programming fundamentals</td>
-          </tr>
-          <tr>
-            <td>Junior Web Developer</td>
-            <td>HTML, CSS and JavaScript</td>
-          </tr>
-          <tr>
-            <td>Data Science Trainee</td>
-            <td>Python, statistics and data analysis</td>
-          </tr>
-          <tr>
-            <td>Reporting Analyst</td>
-            <td>Excel, SQL and data visualisation</td>
-          </tr>
-          <tr>
-            <td>Software Developer Trainee</td>
-            <td>Programming, databases and application development</td>
-          </tr>
-          <tr>
-            <td>Business Intelligence Analyst</td>
-            <td>SQL, Power BI and analytical skills</td>
-          </tr>
-        </tbody>
-      </table>
-      <p>
-        Before selecting a course, review job descriptions for the roles you are
-        interested in. This can help you understand which technical skills and
-        project experience employers expect.
-      </p>
-
-      <h2>How to Choose the Right Computer Course After BSc</h2>
-
-      <ArticleImage
-        src={images.roadmap}
-        alt="BSc graduate preparing an IT skills portfolio and career plan"
-      />
-
-      <p>
-        Selecting a course is an important step. Instead of choosing only based
-        on popularity, compare the programme with your educational background
-        and career goals.
-      </p>
+      <h3>Questions to ask before enrolling</h3>
 
       <ol>
-        <li>
-          <strong>Identify your career interests:</strong> Decide whether you
-          prefer programming, analysing data, developing applications or working
-          with emerging technologies.
-        </li>
-        <li>
-          <strong>Review the syllabus:</strong> Check the complete curriculum
-          and identify the tools, languages and practical topics included.
-        </li>
-        <li>
-          <strong>Understand the eligibility criteria:</strong> Some programmes
-          are designed for beginners, while others may expect prior programming
-          or mathematical knowledge. Check the requirements carefully.
-        </li>
-        <li>
-          <strong>Prioritise practical training:</strong> Look for programmes
-          that include assignments, exercises and projects. Practical learning
-          can help you apply technical concepts.
-        </li>
-        <li>
-          <strong>Compare course duration and learning format:</strong> Choose a
-          programme that fits your schedule and gives you enough time to
-          practise.
-        </li>
-        <li>
-          <strong>Ask about career support:</strong> Find out whether the
-          institute offers resume guidance, interview preparation or placement
-          assistance. Understand what support is actually provided.
-        </li>
-      </ol>
-
-      <h2>How to Prepare for an IT Career After BSc</h2>
-
-      <p>
-        Once you have selected a learning path, follow a structured approach to
-        develop your skills.
-      </p>
-
-      <ol>
-        <li>
-          <strong>Strengthen computer fundamentals:</strong> Understand
-          operating systems, files, software applications and basic computer
-          operations.
-        </li>
-        <li>
-          <strong>Select one technical area:</strong> Choose a starting point
-          such as Python, Data Analytics or Full Stack Development.
-        </li>
-        <li>
-          <strong>Learn the fundamentals:</strong> Focus on programming
-          concepts, databases, data handling or other foundational topics
-          relevant to your chosen path.
-        </li>
-        <li>
-          <strong>Practise through projects:</strong> Build small applications,
-          analyse datasets or create dashboards to apply what you have learned.
-        </li>
-        <li>
-          <strong>Develop a portfolio:</strong> Keep examples of your work so
-          you can demonstrate your practical knowledge.
-        </li>
-        <li>
-          <strong>Prepare for job applications:</strong> Create a clear resume,
-          practise technical questions and learn how to explain your projects
-          during interviews.
-        </li>
+        <li>Is the programme suitable for BSc graduates?</li>
+        <li>Does the course begin with foundational topics?</li>
+        <li>What software and tools will I learn?</li>
+        <li>Are practical assignments included?</li>
+        <li>Will I complete a project during the programme?</li>
+        <li>What career guidance is available after training?</li>
       </ol>
 
       <p>
-        Consistent practice and a clear learning plan can help you move from
-        academic knowledge towards practical technical skills.
+        Aptech Learning Whitefield lists technology programmes including Data
+        Science, Data Analytics, Python Programming, AI and Machine Learning,
+        Full Stack Development and Cloud Computing. Check the current programme
+        page for the latest syllabus, eligibility, duration and availability.
       </p>
 
-      <h2>Explore IT Courses at Aptech Learning Whitefield</h2>
+      <h2>6. Why Practical Projects Matter for Science Graduates</h2>
 
       <p>
-        BSc graduates interested in technology can explore different learning
-        options based on their interests and career goals. Aptech Learning
-        Whitefield lists programmes in areas such as Data Analytics, Data
-        Science, Python Programming, AI and Machine Learning, and other
-        technology-related subjects.
-      </p>
-
-      <p>
-        Before selecting a programme, review the course syllabus, eligibility
-        requirements, duration and available learning format. You can also
-        discuss your BSc specialisation and learning goals with the centre to
-        understand which programme may be suitable.
+        Learning concepts is important, but applying them helps you understand
+        how technology works in practical situations.
       </p>
 
       <p>
-        Visit the{" "}
-        <a href="https://www.aptechwhitefield.com/courses?utm_source=website&utm_medium=blog&utm_campaign=organic">
-          Aptech Learning Whitefield courses page
-        </a>{" "}
-        to explore available IT learning options.
+        Projects also give you an opportunity to organise and demonstrate the
+        skills you have developed.
       </p>
 
-      <h2>Start Your IT Learning Journey After BSc</h2>
+      <p>Here are some beginner-friendly examples.</p>
+
+      <div className="my-8 overflow-x-auto">
+        <table className="w-full border-collapse text-[18px]">
+          <thead>
+            <tr className="bg-slate-100">
+              <th scope="col" className="border border-slate-200 p-3 text-left">
+                Learning Path
+              </th>
+              <th scope="col" className="border border-slate-200 p-3 text-left">
+                Example Project
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td className="border border-slate-200 p-3">
+                Python Programming
+              </td>
+              <td className="border border-slate-200 p-3">
+                Create a basic calculator or expense tracker
+              </td>
+            </tr>
+            <tr>
+              <td className="border border-slate-200 p-3">Data Analytics</td>
+              <td className="border border-slate-200 p-3">
+                Analyse a sample sales dataset and create a dashboard
+              </td>
+            </tr>
+            <tr>
+              <td className="border border-slate-200 p-3">Data Science</td>
+              <td className="border border-slate-200 p-3">
+                Explore a dataset and prepare a simple analysis report
+              </td>
+            </tr>
+            <tr>
+              <td className="border border-slate-200 p-3">
+                AI and Machine Learning
+              </td>
+              <td className="border border-slate-200 p-3">
+                Build an introductory classification exercise using sample data
+              </td>
+            </tr>
+            <tr>
+              <td className="border border-slate-200 p-3">
+                Full Stack Development
+              </td>
+              <td className="border border-slate-200 p-3">
+                Develop a simple student-record management website
+              </td>
+            </tr>
+            <tr>
+              <td className="border border-slate-200 p-3">Cloud Computing</td>
+              <td className="border border-slate-200 p-3">
+                Practise deploying a basic application in a learning environment
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>How to present your projects</h3>
+
+      <p>For every project, document:</p>
+
+      <ol>
+        <li>The problem you wanted to solve.</li>
+        <li>The tools and technologies you used.</li>
+        <li>The steps you followed.</li>
+        <li>The challenges you faced.</li>
+        <li>The outcome and what you learned.</li>
+      </ol>
 
       <p>
-        Your BSc degree can provide a foundation for developing analytical and
-        problem-solving skills. By adding practical knowledge in Python, Data
-        Analytics, Data Science, Full Stack Development or AI, you can explore
-        new technology-related career directions.
+        A well-explained beginner project can help you demonstrate your learning
+        process. It does not need to be complicated to be useful.
+      </p>
+
+      <ArticleImage
+        src={images.practicalProject}
+        alt="Science graduate presenting a beginner data analysis project with charts, code and project notes."
+        title="Demonstrating Skills Through a Practical Project"
+      />
+
+      <h2>7. A Simple Learning Roadmap After BSc</h2>
+
+      <p>If you are unsure where to begin, use a step-by-step approach.</p>
+
+      <ol>
+        <li>
+          <strong>Step 1: Review your educational background</strong>
+          <br />
+          Identify the subjects you studied and the skills you already have.
+          Consider whether you are comfortable with mathematics, logical
+          reasoning, computer applications or programming.
+        </li>
+        <li>
+          <strong>Step 2: Identify your preferred technology area</strong>
+          <br />
+          Decide whether you are more interested in data, coding, web
+          applications, artificial intelligence or cloud infrastructure.
+        </li>
+        <li>
+          <strong>Step 3: Understand the prerequisites</strong>
+          <br />
+          Review the basic knowledge required for your selected programme. If
+          you are new to programming, begin with introductory lessons before
+          attempting advanced topics.
+        </li>
+        <li>
+          <strong>Step 4: Select a suitable course</strong>
+          <br />
+          Compare the syllabus, course duration, eligibility, practical
+          assignments and learning format.
+        </li>
+        <li>
+          <strong>Step 5: Practise regularly</strong>
+          <br />
+          Set aside time for exercises, assignments and revision. Regular
+          practice helps you understand concepts more effectively.
+        </li>
+        <li>
+          <strong>Step 6: Complete practical projects</strong>
+          <br />
+          Apply your learning to small projects and document your work.
+        </li>
+        <li>
+          <strong>Step 7: Prepare for career opportunities</strong>
+          <br />
+          Organise your resume, practise explaining your projects and prepare
+          for interviews related to your chosen learning path.
+        </li>
+      </ol>
+
+      <h2>8. Common Mistakes to Avoid When Choosing an IT Course</h2>
+
+      <p>
+        A good course decision requires more than selecting a popular
+        technology. Avoid these common mistakes:
+      </p>
+
+      <ul>
+        <li>
+          <strong>Choosing a course only because it is trending:</strong> Make
+          sure the subject genuinely interests you.
+        </li>
+        <li>
+          <strong>Ignoring eligibility requirements:</strong> Check the
+          prerequisites before enrolling.
+        </li>
+        <li>
+          <strong>Skipping fundamentals:</strong> Build a strong foundation
+          before moving to advanced concepts.
+        </li>
+        <li>
+          <strong>Learning too many technologies together:</strong> Focus on one
+          learning path at a time.
+        </li>
+        <li>
+          <strong>Ignoring practical work:</strong> Complete assignments and
+          projects instead of relying only on theory.
+        </li>
+        <li>
+          <strong>Expecting immediate employment:</strong> Course completion is
+          one part of career preparation, not a guarantee of a job.
+        </li>
+        <li>
+          <strong>Not comparing course details:</strong> Review the syllabus,
+          schedule, fees and support before making a decision.
+        </li>
+      </ul>
+
+      <h2>Conclusion</h2>
+
+      <p>
+        A BSc degree can be a useful starting point for exploring different
+        technology learning paths. Whether your background is mathematics,
+        physics, chemistry, biology or computer science, you can build
+        additional technical skills through structured learning and regular
+        practice.
       </p>
 
       <p>
-        The important step is to choose a course that matches your interests,
-        understand its prerequisites and practise what you learn through
-        projects.
+        When choosing the <strong>best it course after bsc</strong>, compare
+        options such as Python Programming, Data Analytics, Data Science, AI and
+        Machine Learning, Full Stack Development and Cloud Computing. Consider
+        your interests, existing knowledge, course eligibility and the practical
+        experience offered.
       </p>
 
       <p>
-        Ready to explore the best IT course after BSc? Visit the{" "}
-        <a href="https://www.aptechwhitefield.com/courses?utm_source=website&utm_medium=blog&utm_campaign=organic">
-          Aptech Learning Whitefield courses page
+        If you are wondering{" "}
+        <strong>can non it graduate learn data science</strong>, the answer is
+        yes. Start with programming, mathematics and data fundamentals, then
+        gradually move towards more advanced topics.
+      </p>
+
+      <p>
+        Take time to compare the available programmes and select a learning path
+        that supports your long-term goals.
+      </p>
+
+      <p>
+        Completed your BSc and planning your next step? Explore the technology
+        programmes available at Aptech Learning Whitefield. Review the course
+        details and speak with a counsellor about your academic background,
+        interests and learning goals.
+      </p>
+
+      <p>
+        Explore available courses: <a href={coursesUrl}>{coursesUrl}</a>
+      </p>
+
+      <p>
+        You can also visit the website to enquire about career counselling and
+        current programme availability:{" "}
+        <a href="https://www.aptechwhitefield.com/">
+          https://www.aptechwhitefield.com/
         </a>
-        , review the available technology programmes and speak with the team to
-        identify a suitable learning path for your career goals.
       </p>
 
-      <h2>Frequently Asked Questions</h2>
+      <h2>FAQs</h2>
 
       <h3>1. Which is the best IT course after BSc?</h3>
+
       <p>
-        The best course depends on your interests and specialisation. Data
-        Science and Data Analytics may suit graduates interested in working with
-        data, while Python and Full Stack Development may suit those interested
-        in programming.
+        The right course depends on your interests and existing knowledge.
+        Python Programming, Data Analytics, Data Science, AI and Machine
+        Learning, Full Stack Development and Cloud Computing are options to
+        explore. Compare eligibility and syllabus before choosing.
       </p>
 
-      <h3>2. Can I get an IT job after BSc?</h3>
+      <h3>2. Can non-IT graduates learn Data Science?</h3>
+
       <p>
-        BSc graduates can explore IT opportunities by developing relevant
-        technical skills, gaining practical experience and meeting the
-        requirements of employers.
+        Yes. Graduates from non-IT backgrounds can learn Data Science by
+        developing foundational skills in mathematics, statistics, Python
+        programming and data handling. Regular practice and beginner-friendly
+        projects can help them progress.
       </p>
 
       <h3>3. Which IT course is suitable after BSc Mathematics?</h3>
+
       <p>
-        BSc Mathematics graduates can explore Data Analytics, Data Science and
-        Python Programming. These areas involve logical reasoning, analytical
-        thinking and working with data.
+        BSc Mathematics graduates may explore Data Analytics, Data Science,
+        Python Programming and introductory AI and Machine Learning. Their
+        familiarity with mathematical concepts may be useful, but programming
+        and practical data skills also need to be developed.
       </p>
 
-      <h3>4. Is Python useful after BSc?</h3>
+      <h3>4. Can a BSc Biology graduate learn Python?</h3>
+
       <p>
-        Python is used in data analysis, automation, web development and
-        AI-related applications. It can be a useful programming language to
-        learn after BSc.
+        Yes. A BSc Biology graduate can begin learning Python through
+        introductory programming lessons. Start with variables, conditions,
+        loops and functions before moving to data handling and more advanced
+        applications.
       </p>
 
-      <h3>5. Can a BSc graduate learn Data Science?</h3>
+      <h3>5. Is Data Analytics different from Data Science?</h3>
+
       <p>
-        BSc graduates can learn Data Science by developing programming,
-        statistics, SQL and data analysis skills. Course prerequisites may
-        differ between institutes.
+        Yes. Data Analytics generally focuses on examining data, preparing
+        reports and identifying useful insights. Data Science includes broader
+        work involving programming, statistics, modelling and machine learning.
       </p>
     </article>
   );

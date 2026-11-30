@@ -13,6 +13,10 @@ const categoryColors: Record<string, string> = {
   "Career Guidance": "bg-indigo-50 text-indigo-700",
 };
 const blogCoverImages: Record<string, string> = {
+  "short-term-it-training-whitefield":
+    "/assets/blog-images/short-term-it-training-whitefield/short-term-it-training-whitefield.png",
+  "career-switch-to-it-beginners-guide":
+    "/assets/blog-images/career-switch-to-it-beginners-guide/career-switch-to-it-beginners-guide.png",
   "beyond-accounting-bcom-it-career-options":
     "/assets/blog-images/beyond-accounting-bcom-it-career/bcom-graduate-exploring-it-career-paths.png",
   "which-it-course-has-better-job-opportunities-in-bangalore":
@@ -28,7 +32,7 @@ const blogCoverImages: Record<string, string> = {
   "best-it-course-after-bcom-career-guide":
     "/assets/blog-images/best-it-course-after-bcom/best-it-course-after-bcom-career-guide.webp",
   "best-it-course-after-bsc":
-    "/assets/blog-images/best-it-course-after-bsc/best-it-course-after-bsc-guide.webp",
+    "/assets/blog-images/best-it-course-after-bsc/bsc-graduate-exploring-it-career.png",
   "it-career-options-after-graduation":
     "/assets/blog-images/it-career-options-after-graduation/it-career-options-after-graduation-hero.webp",
   "choosing-technology-skills-after-bcom":

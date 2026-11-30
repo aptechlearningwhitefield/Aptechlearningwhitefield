@@ -65,6 +65,10 @@ export const courseSeoKeywords: Record<string, string> = {
 };
 
 export const blogSeoKeywords: Record<string, string> = {
+  "short-term-it-training-whitefield":
+    "short term computer courses with job placement, weekend it course in whitefield for working professionals, IT training in Whitefield, short-term computer training, practical IT courses",
+  "career-switch-to-it-beginners-guide":
+    "best course for career switch to it, skills needed to get it job in bangalore, IT career change, IT courses for beginners, non-technical to IT career",
   "beyond-accounting-bcom-it-career-options":
     "it career options for bcom graduates, beyond accounting career, bcom to it career, tally vs advanced excel, data analytics course after bcom, python course after bcom, software testing course, bcom graduate jobs, it courses in whitefield",
   "which-it-course-has-better-job-opportunities-in-bangalore":
@@ -76,7 +80,7 @@ export const blogSeoKeywords: Record<string, string> = {
   "best-course-career-switch-to-it":
     "best course for career switch to it, short term computer courses with job placement, non-it to it career transition, technology skills, programming fundamentals, practical it projects, career guidance, technical training",
   "best-it-course-after-bsc":
-    "best it course after bsc, it courses for bsc graduates, computer courses after bsc, career options after bsc, bsc to it career, technology skills, data science, data analytics, python programming, software development, sql, power bi",
+    "best it course after bsc, can non it graduate learn data science",
   "arts-to-it-how-ba-graduates-can-build-a-technology-career":
     "best it course after ba, best course for arts students after graduation, it courses for arts graduates, arts to it career, technology courses after ba, computer skills for graduates, digital skills, data analytics, programming for beginners, python, web development",
   "best-it-course-after-bcom-career-guide":
@@ -313,6 +317,28 @@ export const courseSeoMetadata: Record<string, CourseSEOMetadata> = {
 };
 
 export const blogSeoMetadata: Record<string, CourseSEOMetadata> = {
+  "short-term-it-training-whitefield": {
+    title: "Short-Term IT Training in Whitefield: Choose Wisely",
+    description:
+      "Compare short-term IT courses in Whitefield, explore practical training and flexible batches, and understand what to check before choosing placement support.",
+    ogTitle: "Find the Right Short-Term IT Training in Whitefield",
+    ogDescription:
+      "Compare technology courses, practical learning, flexible schedules and placement assistance before selecting an IT training programme in Whitefield.",
+    twitterTitle: "Short-Term IT Courses: What Should You Check?",
+    twitterDescription:
+      "Explore IT training options in Whitefield and learn how to compare course content, practical projects, weekend schedules and career support.",
+  },
+  "career-switch-to-it-beginners-guide": {
+    title: "Career Switch to IT: A Practical Guide for Beginners",
+    description:
+      "Planning a career change to IT? Explore beginner-friendly technology paths, essential skills, course selection tips and a practical learning roadmap.",
+    ogTitle: "Thinking of Changing Careers? Explore Your Path into IT",
+    ogDescription:
+      "Discover how non-technical graduates and working professionals can develop technology skills, compare IT learning paths and plan a career transition.",
+    twitterTitle: "From a Non-Technical Background to an IT Career",
+    twitterDescription:
+      "Explore beginner-friendly IT learning paths, practical skills and steps to prepare for technology roles in Bangalore.",
+  },
   "beyond-accounting-bcom-it-career-options": {
     title: "Beyond Accounting: IT Career Options for BCom Graduates",
     description:
@@ -369,15 +395,15 @@ export const blogSeoMetadata: Record<string, CourseSEOMetadata> = {
       "Which IT path fits your experience? Compare options, plan your learning and prepare for a career transition with practical projects.",
   },
   "best-it-course-after-bsc": {
-    title: "Best IT Course After BSc: Skills & Career Options",
+    title: "Best IT Course After BSc: Choose Your Tech Career Path Now",
     description:
-      "Explore the best IT course after BSc. Compare Data Science, Python, Data Analytics and other technology skills to plan your next career step.",
-    ogTitle: "Best IT Course After BSc: Skills and Career Opportunities",
+      "Explore IT courses after BSc, compare data science, analytics, Python and development, and choose a learning path that fits your science background and goals.",
+    ogTitle: "Your Science Degree Can Be a Starting Point for Tech",
     ogDescription:
-      "Compare Data Science, Data Analytics, Python, Full Stack Development and AI learning paths for BSc graduates.",
-    twitterTitle: "Best IT Course After BSc: Skills and Career Options",
+      "From data and programming to AI and web development, discover how science graduates can build practical technology skills after graduation.",
+    twitterTitle: "BSc Graduate? Explore These Technology Learning Paths",
     twitterDescription:
-      "Explore IT course options after BSc and choose a technology learning path that fits your interests and career goals.",
+      "See what to learn next: compare programming, data analytics, data science and full stack development before choosing your next course.",
   },
   "arts-to-it-how-ba-graduates-can-build-a-technology-career": {
     title: "Best IT Course After BA: Skills & Career Options",
