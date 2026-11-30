@@ -1,5 +1,42 @@
 [
   {
+    "id": "bp22",
+    "slug": "short-term-it-training-whitefield",
+    "title": "A Smarter Way to Upskill: Short-Term IT Training in Whitefield",
+    "excerpt": "Looking for short-term IT training in Whitefield? Explore technology courses, practical learning opportunities, flexible schedules and placement-support considerations before enrolling.",
+    "category": "Career Guidance",
+    "author": "Aptech Learning Whitefield Content Team",
+    "date": "2026-11-28",
+    "readTime": "12 min read",
+    "featured": true,
+    "tags": [
+      "Short-Term IT Courses in Whitefield",
+      "Weekend IT Classes",
+      "Computer Training",
+      "Career Guidance",
+      "Practical IT Training",
+      "Placement Assistance"
+    ]
+  },
+  {
+    "id": "bp21",
+    "slug": "career-switch-to-it-beginners-guide",
+    "title": "Your First Step into IT: A Practical Career-Change Guide",
+    "excerpt": "Thinking about moving into IT? Explore beginner-friendly technology courses, essential skills and practical steps for changing careers from a non-technical background.",
+    "category": "Career Guidance",
+    "author": "Aptech Learning Whitefield Content Team",
+    "date": "2026-11-28",
+    "readTime": "14 min read",
+    "featured": true,
+    "tags": [
+      "Career Switch to IT",
+      "IT Courses for Beginners",
+      "Career Guidance",
+      "Technology Skills",
+      "IT Jobs in Bangalore"
+    ]
+  },
+  {
     "id": "bp19",
     "slug": "beyond-accounting-bcom-it-career-options",
     "title": "Beyond Accounting: IT Career Options for BCom Graduates",
@@ -92,19 +129,21 @@
   {
     "id": "bp15",
     "slug": "best-it-course-after-bsc",
-    "title": "Best IT Course After BSc: Skills, Courses and Career Opportunities",
-    "excerpt": "Explore the best IT course after BSc. Compare Data Science, Python, Data Analytics and other technology skills to plan your next career step.",
+    "title": "After BSc, Build Your Tech Future: Courses and Skills to Explore",
+    "excerpt": "Explore technology learning paths after BSc, including programming, data analytics, data science and full stack development.",
     "category": "Career Guidance",
-    "author": "Aptech Learning Whitefield Editorial Team",
-    "date": "2026-11-20",
-    "readTime": "9 min read",
+    "author": "Aptech Learning Whitefield Content Team",
+    "date": "2026-11-28",
+    "readTime": "10 min read",
     "featured": true,
     "tags": [
-      "Best IT Course After BSc",
-      "BSc Career Options",
+      "IT Courses After BSc",
+      "Science Graduates",
       "Data Science",
       "Python Programming",
-      "Data Analytics"
+      "Data Analytics",
+      "Full Stack Development",
+      "Technology Careers"
     ]
   },
   {

@@ -602,6 +602,24 @@
     "sectionSubtitle": "Stay updated with the latest in technology, career tips and industry trends",
     "items": [
       {
+        "id": "b8",
+        "category": "Career Guidance",
+        "title": "A Smarter Way to Upskill: Short-Term IT Training in Whitefield",
+        "excerpt": "Looking for short-term IT training in Whitefield? Explore technology courses, practical learning opportunities, flexible schedules and placement-support considerations before enrolling.",
+        "date": "November 28, 2026",
+        "readTime": "12 min read",
+        "slug": "short-term-it-training-whitefield"
+      },
+      {
+        "id": "b7",
+        "category": "Career Guidance",
+        "title": "Your First Step into IT: A Practical Career-Change Guide",
+        "excerpt": "Thinking about moving into IT? Explore beginner-friendly technology courses, essential skills and practical steps for changing careers from a non-technical background.",
+        "date": "November 28, 2026",
+        "readTime": "14 min read",
+        "slug": "career-switch-to-it-beginners-guide"
+      },
+      {
         "id": "b6",
         "category": "Career Guidance",
         "title": "Starting an IT Career in Bangalore: Skills and Course Paths to Explore",
@@ -622,10 +640,10 @@
       {
         "id": "b4",
         "category": "Career Guidance",
-        "title": "Best IT Course After BSc: Skills, Courses and Career Opportunities",
-        "excerpt": "Explore the best IT course after BSc. Compare Data Science, Python, Data Analytics and other technology skills to plan your next career step.",
-        "date": "November 20, 2026",
-        "readTime": "9 min read",
+        "title": "After BSc, Build Your Tech Future: Courses and Skills to Explore",
+        "excerpt": "Explore technology learning paths after BSc, including programming, data analytics, data science and full stack development.",
+        "date": "November 28, 2026",
+        "readTime": "10 min read",
         "slug": "best-it-course-after-bsc"
       },
       {

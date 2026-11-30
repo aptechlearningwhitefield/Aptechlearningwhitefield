@@ -27,6 +27,8 @@ import WhichItCourseHasBetterJobOpportunitiesArticle from "../../components/whic
 import BeyondAccountingBcomItCareerArticle from "../../components/beyond-accounting-bcom-it-career-article";
 import CareerChangeToItArticle from "../../components/career-change-to-it-article";
 import BestCourseCareerSwitchArticle from "../../components/best-course-career-switch-to-it-article";
+import CareerSwitchToItBeginnersGuideArticle from "../../components/career-switch-to-it-beginners-guide-article";
+import ShortTermItTrainingWhitefieldArticle from "../../components/short-term-it-training-whitefield-article";
 
 import { SITE_URL as site } from "../../lib/site-url";
 import { blogSeoMetadata, getBlogSeoKeywords } from "../../lib/seo-metadata";
@@ -55,7 +57,7 @@ const pythonVsJavaHero =
 const bestItCourseAfterBcomHero =
   "/assets/blog-images/best-it-course-after-bcom/best-it-course-after-bcom-career-guide.webp";
 const bestItCourseAfterBscHero =
-  "/assets/blog-images/best-it-course-after-bsc/best-it-course-after-bsc-guide.webp";
+  "/assets/blog-images/best-it-course-after-bsc/bsc-graduate-exploring-it-career.png";
 const careerChangeToItHero =
   "/assets/blog-images/best-course-for-career-switch-to-it/career-change-to-it-beginners-guide.png";
 const bestCourseCareerSwitchHero =
@@ -76,6 +78,10 @@ const whichItCourseJobOpportunitiesHero =
   "/assets/blog-images/which-it-course-has-better-job-opportunities/it-career-learning-paths-bangalore.png";
 const beyondAccountingBcomHero =
   "/assets/blog-images/beyond-accounting-bcom-it-career/bcom-graduate-exploring-it-career-paths.png";
+const careerSwitchToItBeginnersGuideHero =
+  "/assets/blog-images/career-switch-to-it-beginners-guide/career-switch-to-it-beginners-guide.png";
+const shortTermItTrainingWhitefieldHero =
+  "/assets/blog-images/short-term-it-training-whitefield/short-term-it-training-whitefield.png";
 
 export default function BlogDetailPage() {
   const { slug } = useParams<{ slug: string }>();
@@ -134,6 +140,10 @@ export default function BlogDetailPage() {
     post.slug === "which-it-course-has-better-job-opportunities-in-bangalore";
   const isBeyondAccountingBcomArticle =
     post.slug === "beyond-accounting-bcom-it-career-options";
+  const isCareerSwitchToItBeginnersGuideArticle =
+    post.slug === "career-switch-to-it-beginners-guide";
+  const isShortTermItTrainingWhitefieldArticle =
+    post.slug === "short-term-it-training-whitefield";
 
   const coverImage = isAiCareerArticle
     ? `${site}${aiCareerImages.learner}`
@@ -167,7 +177,11 @@ export default function BlogDetailPage() {
                                 ? `${site}${whichItCourseJobOpportunitiesHero}`
                                 : isBeyondAccountingBcomArticle
                                   ? `${site}${beyondAccountingBcomHero}`
-                                  : `${site}/airo-assets/images/blogs/default-blog-image`;
+                                  : isCareerSwitchToItBeginnersGuideArticle
+                                    ? `${site}${careerSwitchToItBeginnersGuideHero}`
+                                    : isShortTermItTrainingWhitefieldArticle
+                                      ? `${site}${shortTermItTrainingWhitefieldHero}`
+                                      : `${site}/airo-assets/images/blogs/default-blog-image`;
 
   const blogSeo = blogSeoMetadata[post.slug];
 
@@ -333,6 +347,10 @@ export default function BlogDetailPage() {
               <WhichItCourseHasBetterJobOpportunitiesArticle />
             ) : isBeyondAccountingBcomArticle ? (
               <BeyondAccountingBcomItCareerArticle />
+            ) : isCareerSwitchToItBeginnersGuideArticle ? (
+              <CareerSwitchToItBeginnersGuideArticle />
+            ) : isShortTermItTrainingWhitefieldArticle ? (
+              <ShortTermItTrainingWhitefieldArticle />
             ) : (
               <div className="prose prose-lg max-w-none text-slate-700 leading-relaxed">
                 <div className="bg-blue-50 border-l-4 border-primary p-6 rounded-r-lg mb-8">
