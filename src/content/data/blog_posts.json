@@ -1,5 +1,120 @@
 [
   {
+    "id": "bp28",
+    "slug": "30-day-technology-learning-plan-beginners",
+    "title": "Your First 30 Days in Technology: A Practical Learning Plan for Beginners",
+    "excerpt": "Explore an it for beginners course through a practical 30-day plan covering computer basics, Python, data and AI, with learning steps for Whitefield beginners.",
+    "category": "IT Training",
+    "author": "Aptech Learning Whitefield Editorial Team",
+    "date": "2026-12-11",
+    "readTime": "10 min read",
+    "featured": true,
+    "tags": [
+      "IT Learning for Beginners",
+      "Beginner Technology Skills",
+      "Computer Fundamentals",
+      "Python Learning",
+      "Data Science Basics",
+      "Artificial Intelligence",
+      "Whitefield Education"
+    ]
+  },
+  {
+    "id": "bp27",
+    "slug": "artificial-intelligence-course-bangalore",
+    "title": "Artificial Intelligence for Beginners: A Practical Guide to Starting Your AI Learning Journey",
+    "excerpt": "Explore artificial intelligence basics, beginner skills and learning choices in Bangalore. Understand where to start before choosing an AI learning path.",
+    "category": "AI & Machine Learning",
+    "author": "Aptech Learning Whitefield Editorial Team",
+    "date": "2026-12-10",
+    "readTime": "12 min read",
+    "featured": true,
+    "tags": [
+      "Artificial Intelligence for Beginners",
+      "AI Fundamentals",
+      "Beginner IT Learning",
+      "Machine Learning Basics",
+      "Technology Education",
+      "Whitefield Learning"
+    ]
+  },
+  {
+    "id": "bp26",
+    "slug": "data-science-vs-full-stack-development",
+    "title": "Data Science vs Full Stack Development: Which Path Should Beginners Choose?",
+    "excerpt": "A beginner-friendly comparison of data science and full stack development, explaining their different purposes, skills and practical applications.",
+    "category": "Data Science",
+    "author": "Aptech Learning Whitefield Editorial Team",
+    "date": "2026-12-09",
+    "readTime": "10 min read",
+    "featured": true,
+    "tags": [
+      "Data Science vs Full Stack Development",
+      "Technology Careers",
+      "Programming for Beginners",
+      "Data Analysis",
+      "Web Development"
+    ]
+  },
+  {
+    "id": "bp25",
+    "slug": "data-science-beginners-guide",
+    "title": "From Confusing Data to Clear Insights: A Beginner’s Guide to Data Science",
+    "excerpt": "Explore how beginners turn raw data into useful insights, learn core data science concepts, and evaluate training options at Aptech Learning Whitefield.",
+    "category": "Data Science",
+    "author": "Aptech Learning Whitefield Editorial Team",
+    "date": "2026-12-09",
+    "readTime": "12 min read",
+    "featured": true,
+    "tags": [
+      "Data Science for Beginners",
+      "Data Analysis",
+      "Data Visualisation",
+      "Beginner IT Learning",
+      "Aptech Learning Whitefield"
+    ]
+  },
+  {
+    "id": "bp24",
+    "slug": "your-first-python-program",
+    "title": "Your First Python Program: A Practical Learning Guide for Beginners",
+    "excerpt": "Learn how to start Python programming from scratch, understand coding fundamentals and practise your first beginner-level programmes.",
+    "category": "Python",
+    "author": "Aptech Learning Whitefield Editorial Team",
+    "date": "2026-12-09",
+    "readTime": "12 min read",
+    "featured": true,
+    "tags": [
+      "Python Programming for Beginners",
+      "Python Training",
+      "Coding for Beginners",
+      "AI",
+      "Data Science",
+      "Programming Fundamentals",
+      "Aptech Whitefield"
+    ]
+  },
+  {
+    "id": "bp23",
+    "slug": "zero-to-hero-ai-data-python-beginners",
+    "title": "From Zero to Hero: A Beginner's Roadmap to AI, Data and Python",
+    "excerpt": "Starting from zero in technology? Learn how beginners build foundations in AI, Data and Python, practise skills and explore training options in Whitefield.",
+    "category": "IT Training",
+    "author": "Aptech Learning Whitefield Editorial Team",
+    "date": "2026-12-09",
+    "readTime": "12 min read",
+    "featured": true,
+    "tags": [
+      "AI, Data and Python for Beginners",
+      "IT Training",
+      "Beginner Learning",
+      "Python Programming",
+      "Data Science",
+      "Artificial Intelligence",
+      "Aptech Whitefield"
+    ]
+  },
+  {
     "id": "bp22",
     "slug": "short-term-it-training-whitefield",
     "title": "A Smarter Way to Upskill: Short-Term IT Training in Whitefield",

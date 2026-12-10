@@ -8,7 +8,8 @@ import contact_formName_post_0 from "./api/contact/[formName]/POST";
 import health_get_1 from "./api/health/GET";
 import submit_enquiry_post_2 from "../../api/submit-enquiry";
 // </api-imports>
-import { seoRoutes } from "../lib/seo-routes";
+import { seoRoutes, type SeoRoute } from "../lib/seo-routes";
+import { blog_posts } from "virtual:content";
 import {
 	loadAdSenseRuntimeConfig,
 	resolveAdSenseTextFile,
@@ -140,7 +141,15 @@ app.get("/sitemap.xml", (req, res) => {
 		return;
 	}
 	const base = baseUrl(req);
-	const urls = seoRoutes
+	const staticPaths = new Set(seoRoutes.map((route) => route.path));
+	const blogRoutes: SeoRoute[] = blog_posts
+		.map((post) => ({
+			path: `/blogs/${post.slug}`,
+			changefreq: "monthly" as const,
+			priority: 0.6,
+		}))
+		.filter((route) => !staticPaths.has(route.path));
+	const urls = [...seoRoutes, ...blogRoutes]
 		.filter((r) => typeof r.path === "string" && r.path.startsWith("/"))
 		.map((r) => {
 			const loc = `${base}${r.path}`;

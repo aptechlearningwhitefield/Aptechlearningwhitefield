@@ -65,6 +65,18 @@ export const courseSeoKeywords: Record<string, string> = {
 };
 
 export const blogSeoKeywords: Record<string, string> = {
+  "30-day-technology-learning-plan-beginners":
+    "it for beginners course, computer course for beginners, basic computer course in whitefield, python course in whitefield, data science course in whitefield, ai ml course in whitefield, artificial intelligence course in bangalore, computer institute in whitefield, computer classes in whitefield, it training institute near itpl, technology learning roadmap, beginner IT skills, computer fundamentals, digital literacy, programming fundamentals, Python basics, data fundamentals, artificial intelligence basics, machine learning introduction, beginner technology projects, practical computer skills",
+  "artificial-intelligence-course-bangalore":
+    "artificial intelligence course in bangalore, ai ml course in whitefield, basic computer course in whitefield, computer course for beginners, it for beginners course, computer institute in whitefield, computer training institute in whitefield bangalore, computer classes in whitefield, it training institute near itpl, which computer course is best after 12th, artificial intelligence basics, machine learning, AI applications, AI tools, beginner technology skills, data analysis, automation, AI learning path, digital skills",
+  "data-science-vs-full-stack-development":
+    "data science vs full stack development, data analysis, datasets, programming, web development, frontend, backend, databases, data visualisation, machine learning, software applications",
+  "data-science-beginners-guide":
+    "data science course in whitefield, data science course in bangalore with placement, smart pro data science aptech, raw data, data cleaning, data analysis, data visualisation, patterns, insights, datasets, machine learning, beginner learning path",
+  "your-first-python-program":
+    "python course in whitefield, python training in bangalore, aptech certified python developer, python course fees in bangalore, python programming for beginners, python coding fundamentals, programming logic, python practical projects, python applications, beginner coding exercises, data science with python, ai programming fundamentals",
+  "zero-to-hero-ai-data-python-beginners":
+    "it for beginners course, computer course for beginners, basic computer course in whitefield, python course in whitefield, data science course in whitefield, ai ml course in whitefield, artificial intelligence course in bangalore",
   "short-term-it-training-whitefield":
     "short term computer courses with job placement, weekend it course in whitefield for working professionals, IT training in Whitefield, short-term computer training, practical IT courses",
   "career-switch-to-it-beginners-guide":
@@ -317,6 +329,72 @@ export const courseSeoMetadata: Record<string, CourseSEOMetadata> = {
 };
 
 export const blogSeoMetadata: Record<string, CourseSEOMetadata> = {
+  "30-day-technology-learning-plan-beginners": {
+    title: "IT for Beginners Course: A Practical 30-Day Learning Plan",
+    description:
+      "Explore an it for beginners course through a practical 30-day plan covering computer basics, Python, data and AI, with learning steps for Whitefield beginners.",
+    ogTitle: "Thirty Days to Build Your Technology Foundations",
+    ogDescription:
+      "Not sure where to begin with technology? This beginner roadmap breaks the first month into manageable steps, from computer confidence to introductory AI concepts.",
+    twitterTitle: "A Beginner's First Month in Technology",
+    twitterDescription:
+      "See how to structure your first 30 days of learning, practise foundational skills and explore Python, data and AI without rushing into advanced topics.",
+  },
+  "artificial-intelligence-course-bangalore": {
+    title: "Artificial Intelligence Course in Bangalore for Beginners",
+    description:
+      "Explore artificial intelligence basics, beginner skills and learning choices in Bangalore. Understand where to start before choosing an AI learning path.",
+    ogTitle: "Curious About AI? Start with the Concepts Behind It",
+    ogDescription:
+      "Discover how artificial intelligence works in everyday tools, what beginners can learn first and how to evaluate a structured learning path in Bangalore.",
+    twitterTitle: "Could AI Be Your Next Learning Step?",
+    twitterDescription:
+      "A practical introduction to AI for beginners, from everyday examples and foundational skills to choosing a suitable course and learning environment.",
+  },
+  "data-science-vs-full-stack-development": {
+    title: "Data Science vs Full Stack Development: A Beginner Guide",
+    description:
+      "Compare data science and full stack development for beginners. Explore the skills, work, learning paths and questions to consider before choosing a direction.",
+    ogTitle: "Two Technology Paths, Two Different Ways to Build",
+    ogDescription:
+      "One path explores patterns in data; the other builds applications people use. Understand what each field involves before deciding where to start.",
+    twitterTitle: "Should You Work with Data or Build Applications?",
+    twitterDescription:
+      "See how data science and full stack development differ in day-to-day work, foundational skills and learning priorities for beginners.",
+  },
+  "data-science-beginners-guide": {
+    title: "Data Science Course in Whitefield: Beginner Learning Guide",
+    description:
+      "Explore how beginners turn raw data into useful insights, learn core data science concepts, and evaluate training options at Aptech Learning Whitefield.",
+    ogTitle: "How Does Raw Data Become a Useful Decision?",
+    ogDescription:
+      "Follow the journey from scattered information to clear patterns, visual explanations and informed decisions in this beginner-friendly guide to data science.",
+    twitterTitle: "Start Seeing the Story Hidden in Data",
+    twitterDescription:
+      "What can a spreadsheet reveal? Understand the beginner steps behind organising data, spotting patterns and explaining findings with confidence.",
+  },
+  "your-first-python-program": {
+    title: "Learn Python from Zero: A Beginner's Practical Guide",
+    description:
+      "Learn Python from the basics through beginner-friendly concepts and coding exercises. Explore practical learning steps at Aptech Learning Whitefield today.",
+    ogTitle: "Never Coded Before? Take Your First Steps with Python",
+    ogDescription:
+      "Discover how Python works, what beginners should learn first and how simple practice can build a foundation for exploring Data and AI.",
+    twitterTitle: "Your First Python Program Starts Here",
+    twitterDescription:
+      "New to coding? Explore Python basics, beginner projects and a practical path from your first line of code to AI and Data learning.",
+  },
+  "zero-to-hero-ai-data-python-beginners": {
+    title: "AI, Data and Python: A Beginner Learning Roadmap Guide Now",
+    description:
+      "Starting from zero in technology? Learn how beginners build foundations in AI, Data and Python, practise skills and explore training options in Whitefield.",
+    ogTitle: "No Tech Background? Start Your AI, Data and Python Journey",
+    ogDescription:
+      "A practical beginner's guide to understanding AI, working with data and learning Python, with clear first steps for exploring technology training.",
+    twitterTitle: "Your First Steps into Technology Start Here",
+    twitterDescription:
+      "Explore beginner-friendly ways to approach AI, Data and Python, build confidence through practice and decide what to learn next.",
+  },
   "short-term-it-training-whitefield": {
     title: "Short-Term IT Training in Whitefield: Choose Wisely",
     description:
