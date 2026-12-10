@@ -11,8 +11,21 @@ const categoryColors: Record<string, string> = {
   Python: "bg-green-50 text-green-700",
   "Generative AI": "bg-orange-50 text-orange-700",
   "Career Guidance": "bg-indigo-50 text-indigo-700",
+  "IT Training": "bg-cyan-50 text-cyan-700",
 };
 const blogCoverImages: Record<string, string> = {
+  "30-day-technology-learning-plan-beginners":
+    "/assets/blog-images/your-first-30-days-in technology_pic/first-30-days-technology-learning-beginners.png",
+  "artificial-intelligence-course-bangalore":
+    "/assets/blog-images/artificial-intelligence_pic/artificial-intelligence-for-beginners-bangalore.png",
+  "data-science-vs-full-stack-development":
+    "/assets/blog-images/data-science-vs-full-stack-development_pic/data-science-vs-full-stack-development-guide.png",
+  "data-science-beginners-guide":
+    "/assets/blog-images/confusing-data-to-clear-insights_pic/raw-data-to-organised-dataset-data-science.png",
+  "your-first-python-program":
+    "/assets/blog-images/your-first-python-program_pic/python-programming-for-beginners-first-coding.png",
+  "zero-to-hero-ai-data-python-beginners":
+    "/assets/blog-images/from_zero_to_hero_pic/zero-to-hero-ai-data-python-beginners.png",
   "short-term-it-training-whitefield":
     "/assets/blog-images/short-term-it-training-whitefield/short-term-it-training-whitefield.png",
   "career-switch-to-it-beginners-guide":
@@ -215,6 +228,20 @@ export default function BlogPage() {
                     <p className="text-slate-500 text-sm leading-relaxed mb-4 line-clamp-3">
                       {post.excerpt}
                     </p>
+                    <div className="mb-4 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
+                      <span>{post.author}</span>
+                      <time dateTime={post.date}>
+                        {new Date(`${post.date}T00:00:00Z`).toLocaleDateString(
+                          "en-US",
+                          {
+                            year: "numeric",
+                            month: "long",
+                            day: "numeric",
+                            timeZone: "UTC",
+                          },
+                        )}
+                      </time>
+                    </div>
                     <div className="flex items-center justify-between">
                       <span className="flex items-center gap-1.5 text-xs text-slate-400">
                         <Clock size={12} />
@@ -294,6 +321,20 @@ export default function BlogPage() {
                     <p className="text-slate-500 text-xs leading-relaxed mb-3 line-clamp-2">
                       {post.excerpt}
                     </p>
+                    <div className="mb-3 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
+                      <span>{post.author}</span>
+                      <time dateTime={post.date}>
+                        {new Date(`${post.date}T00:00:00Z`).toLocaleDateString(
+                          "en-US",
+                          {
+                            year: "numeric",
+                            month: "long",
+                            day: "numeric",
+                            timeZone: "UTC",
+                          },
+                        )}
+                      </time>
+                    </div>
                     <div className="flex items-center justify-between">
                       <span className="flex items-center gap-1 text-xs text-slate-400">
                         <Clock size={11} />

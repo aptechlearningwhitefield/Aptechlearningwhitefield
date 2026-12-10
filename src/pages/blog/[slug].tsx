@@ -29,6 +29,18 @@ import CareerChangeToItArticle from "../../components/career-change-to-it-articl
 import BestCourseCareerSwitchArticle from "../../components/best-course-career-switch-to-it-article";
 import CareerSwitchToItBeginnersGuideArticle from "../../components/career-switch-to-it-beginners-guide-article";
 import ShortTermItTrainingWhitefieldArticle from "../../components/short-term-it-training-whitefield-article";
+import DataScienceBeginnersGuideArticle from "../../components/data-science-beginners-guide-article";
+import DataScienceVsFullStackDevelopmentArticle from "../../components/data-science-vs-full-stack-development-article";
+import YourFirstPythonProgramArticle from "../../components/your-first-python-program-article";
+import ArtificialIntelligenceBeginnersArticle from "../../components/artificial-intelligence-beginners-article";
+import First30DaysTechnologyArticle from "../../components/first-30-days-technology-article";
+import ZeroToHeroArticle from "../../components/zero-to-hero-article";
+import { dataScienceVsFullStackDevelopmentFaqs } from "../../lib/data-science-vs-full-stack-development-faqs";
+import { dataScienceBeginnersGuideFaqs } from "../../lib/data-science-beginners-guide-faqs";
+import { yourFirstPythonProgramFaqs } from "../../lib/your-first-python-program-faqs";
+import { zeroToHeroFaqs } from "../../lib/zero-to-hero-faqs";
+import { artificialIntelligenceBeginnersFaqs } from "../../lib/artificial-intelligence-beginners-faqs";
+import { first30DaysTechnologyFaqs } from "../../lib/first-30-days-technology-faqs";
 
 import { SITE_URL as site } from "../../lib/site-url";
 import { blogSeoMetadata, getBlogSeoKeywords } from "../../lib/seo-metadata";
@@ -38,6 +50,7 @@ const categoryColors: Record<string, string> = {
   "Data Science": "bg-purple-50 text-purple-700",
   Python: "bg-green-50 text-green-700",
   "Generative AI": "bg-orange-50 text-orange-700",
+  "IT Training": "bg-cyan-50 text-cyan-700",
 };
 
 const aiCareerImages = {
@@ -144,44 +157,68 @@ export default function BlogDetailPage() {
     post.slug === "career-switch-to-it-beginners-guide";
   const isShortTermItTrainingWhitefieldArticle =
     post.slug === "short-term-it-training-whitefield";
+  const isDataScienceBeginnersGuideArticle =
+    post.slug === "data-science-beginners-guide";
+  const isDataScienceVsFullStackDevelopmentArticle =
+    post.slug === "data-science-vs-full-stack-development";
+  const isYourFirstPythonProgramArticle =
+    post.slug === "your-first-python-program";
+  const isZeroToHeroArticle =
+    post.slug === "zero-to-hero-ai-data-python-beginners";
+  const isArtificialIntelligenceBeginnersArticle =
+    post.slug === "artificial-intelligence-course-bangalore";
+  const isFirst30DaysTechnologyArticle =
+    post.slug === "30-day-technology-learning-plan-beginners";
 
-  const coverImage = isAiCareerArticle
-    ? `${site}${aiCareerImages.learner}`
-    : isDataScienceVsAnalyticsArticle
-      ? `${site}${dataScienceVsAnalyticsHero}`
-      : isWeekendComputerClassesArticle
-        ? `${site}${weekendComputerClassesHero}`
-        : isPythonVsJavaArticle
-          ? `${site}${pythonVsJavaHero}`
-          : isBestItCourseAfterBcomArticle
-            ? `${site}${bestItCourseAfterBcomHero}`
-            : isBestItCourseAfterBscArticle
-              ? `${site}${bestItCourseAfterBscHero}`
-              : isCareerChangeToItArticle
-                ? `${site}${careerChangeToItHero}`
-                : isBestCourseCareerSwitchArticle
-                  ? `${site}${bestCourseCareerSwitchHero}`
-                  : isStartingItCareerBangaloreArticle
-                    ? `${site}${startingItCareerBangaloreHero}`
-                    : isChoosingTechnologySkillsAfterBcomArticle
-                      ? `${site}${choosingTechnologySkillsAfterBcomHero}`
-                      : isHowBcomGraduatesItCareerArticle
-                        ? `${site}${howBcomGraduatesItCareerHero}`
-                        : isWhichComputerCourseAfter12thArticle
-                          ? `${site}${whichComputerCourseAfter12thHero}`
-                          : isItCareerOptionsAfterGraduationArticle
-                            ? `${site}${itCareerOptionsAfterGraduationHero}`
-                            : isArtsToItBaGraduatesArticle
-                              ? `${site}${artsToItBaGraduatesHero}`
-                              : isWhichItCourseJobOpportunitiesArticle
-                                ? `${site}${whichItCourseJobOpportunitiesHero}`
-                                : isBeyondAccountingBcomArticle
-                                  ? `${site}${beyondAccountingBcomHero}`
-                                  : isCareerSwitchToItBeginnersGuideArticle
-                                    ? `${site}${careerSwitchToItBeginnersGuideHero}`
-                                    : isShortTermItTrainingWhitefieldArticle
-                                      ? `${site}${shortTermItTrainingWhitefieldHero}`
-                                      : `${site}/airo-assets/images/blogs/default-blog-image`;
+  const coverImage = isFirst30DaysTechnologyArticle
+    ? `${site}/assets/blog-images/your-first-30-days-in technology_pic/first-30-days-technology-learning-beginners.png`
+    : isArtificialIntelligenceBeginnersArticle
+    ? `${site}/assets/blog-images/artificial-intelligence_pic/artificial-intelligence-for-beginners-bangalore.png`
+    : isDataScienceVsFullStackDevelopmentArticle
+    ? `${site}/assets/blog-images/data-science-vs-full-stack-development_pic/data-science-vs-full-stack-development-guide.png`
+    : isDataScienceBeginnersGuideArticle
+    ? `${site}/assets/blog-images/confusing-data-to-clear-insights_pic/raw-data-to-organised-dataset-data-science.png`
+    : isYourFirstPythonProgramArticle
+    ? `${site}/assets/blog-images/your-first-python-program_pic/python-programming-for-beginners-first-coding.png`
+    : isZeroToHeroArticle
+    ? `${site}/assets/blog-images/from_zero_to_hero_pic/zero-to-hero-ai-data-python-beginners.png`
+    : isAiCareerArticle
+      ? `${site}${aiCareerImages.learner}`
+      : isDataScienceVsAnalyticsArticle
+        ? `${site}${dataScienceVsAnalyticsHero}`
+        : isWeekendComputerClassesArticle
+          ? `${site}${weekendComputerClassesHero}`
+          : isPythonVsJavaArticle
+            ? `${site}${pythonVsJavaHero}`
+            : isBestItCourseAfterBcomArticle
+              ? `${site}${bestItCourseAfterBcomHero}`
+              : isBestItCourseAfterBscArticle
+                ? `${site}${bestItCourseAfterBscHero}`
+                : isCareerChangeToItArticle
+                  ? `${site}${careerChangeToItHero}`
+                  : isBestCourseCareerSwitchArticle
+                    ? `${site}${bestCourseCareerSwitchHero}`
+                    : isStartingItCareerBangaloreArticle
+                      ? `${site}${startingItCareerBangaloreHero}`
+                      : isChoosingTechnologySkillsAfterBcomArticle
+                        ? `${site}${choosingTechnologySkillsAfterBcomHero}`
+                        : isHowBcomGraduatesItCareerArticle
+                          ? `${site}${howBcomGraduatesItCareerHero}`
+                          : isWhichComputerCourseAfter12thArticle
+                            ? `${site}${whichComputerCourseAfter12thHero}`
+                            : isItCareerOptionsAfterGraduationArticle
+                              ? `${site}${itCareerOptionsAfterGraduationHero}`
+                              : isArtsToItBaGraduatesArticle
+                                ? `${site}${artsToItBaGraduatesHero}`
+                                : isWhichItCourseJobOpportunitiesArticle
+                                  ? `${site}${whichItCourseJobOpportunitiesHero}`
+                                  : isBeyondAccountingBcomArticle
+                                    ? `${site}${beyondAccountingBcomHero}`
+                                    : isCareerSwitchToItBeginnersGuideArticle
+                                      ? `${site}${careerSwitchToItBeginnersGuideHero}`
+                                      : isShortTermItTrainingWhitefieldArticle
+                                        ? `${site}${shortTermItTrainingWhitefieldHero}`
+                                        : `${site}/airo-assets/images/blogs/default-blog-image`;
 
   const blogSeo = blogSeoMetadata[post.slug];
 
@@ -213,6 +250,78 @@ export default function BlogDetailPage() {
       "@id": `${site}/#organization`,
     },
   };
+  const faqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: zeroToHeroFaqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.q,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: faq.a,
+      },
+    })),
+  };
+  const pythonProgramFaqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: yourFirstPythonProgramFaqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.q,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: faq.a,
+      },
+    })),
+  };
+  const dataScienceBeginnersGuideFaqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: dataScienceBeginnersGuideFaqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.q,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: faq.a,
+      },
+    })),
+  };
+  const dataScienceVsFullStackDevelopmentFaqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: dataScienceVsFullStackDevelopmentFaqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.q,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: faq.a,
+      },
+    })),
+  };
+  const artificialIntelligenceBeginnersFaqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: artificialIntelligenceBeginnersFaqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.q,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: faq.a,
+      },
+    })),
+  };
+  const first30DaysTechnologyFaqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: first30DaysTechnologyFaqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.q,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: faq.a,
+      },
+    })),
+  };
 
   return (
     <>
@@ -239,6 +348,36 @@ export default function BlogDetailPage() {
         <meta name="robots" content="index, follow" />
 
         <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
+        {isZeroToHeroArticle && (
+          <script type="application/ld+json">
+            {JSON.stringify(faqJsonLd)}
+          </script>
+        )}
+        {isYourFirstPythonProgramArticle && (
+          <script type="application/ld+json">
+            {JSON.stringify(pythonProgramFaqJsonLd)}
+          </script>
+        )}
+        {isDataScienceBeginnersGuideArticle && (
+          <script type="application/ld+json">
+            {JSON.stringify(dataScienceBeginnersGuideFaqJsonLd)}
+          </script>
+        )}
+        {isDataScienceVsFullStackDevelopmentArticle && (
+          <script type="application/ld+json">
+            {JSON.stringify(dataScienceVsFullStackDevelopmentFaqJsonLd)}
+          </script>
+        )}
+        {isArtificialIntelligenceBeginnersArticle && (
+          <script type="application/ld+json">
+            {JSON.stringify(artificialIntelligenceBeginnersFaqJsonLd)}
+          </script>
+        )}
+        {isFirst30DaysTechnologyArticle && (
+          <script type="application/ld+json">
+            {JSON.stringify(first30DaysTechnologyFaqJsonLd)}
+          </script>
+        )}
       </Helmet>
 
       <main>
@@ -261,6 +400,20 @@ export default function BlogDetailPage() {
         {/* Article Header */}
         <section className="py-12 md:py-16 bg-gradient-to-b from-slate-50 to-white border-b border-slate-100">
           <div className="container mx-auto px-4 max-w-4xl">
+            <nav
+              aria-label="Breadcrumb"
+              className="mb-6 text-sm text-slate-500"
+            >
+              <Link to="/" className="hover:text-primary">
+                Home
+              </Link>
+              <span aria-hidden="true"> / </span>
+              <Link to="/blogs" className="hover:text-primary">
+                Blog
+              </Link>
+              <span aria-hidden="true"> / </span>
+              <span aria-current="page">{post.title}</span>
+            </nav>
             <div className="mb-6 flex flex-wrap gap-3 items-center">
               <span
                 className={`text-xs font-bold px-3 py-1.5 rounded-full ${
@@ -315,7 +468,34 @@ export default function BlogDetailPage() {
         {/* Article Content */}
         <section className="py-12 md:py-16">
           <div className="container mx-auto px-4 max-w-4xl">
-            {isAiCareerArticle ? (
+            {isZeroToHeroArticle && (
+              <img
+                src={
+                  isZeroToHeroArticle
+                    ? "/assets/blog-images/from_zero_to_hero_pic/zero-to-hero-ai-data-python-beginners.png"
+                    : coverImage
+                }
+                alt="Beginner learning AI, Data and Python in a technology training environment."
+                title="Start Your Technology Journey"
+                loading="eager"
+                width={1730}
+                height={909}
+                className="mb-8 h-auto w-full rounded-xl"
+              />
+            )}
+            {isFirst30DaysTechnologyArticle ? (
+              <First30DaysTechnologyArticle />
+            ) : isArtificialIntelligenceBeginnersArticle ? (
+              <ArtificialIntelligenceBeginnersArticle />
+            ) : isDataScienceBeginnersGuideArticle ? (
+              <DataScienceBeginnersGuideArticle />
+            ) : isDataScienceVsFullStackDevelopmentArticle ? (
+              <DataScienceVsFullStackDevelopmentArticle />
+            ) : isYourFirstPythonProgramArticle ? (
+              <YourFirstPythonProgramArticle />
+            ) : isZeroToHeroArticle ? (
+              <ZeroToHeroArticle />
+            ) : isAiCareerArticle ? (
               <AiMachineLearningCareerArticle />
             ) : isDataScienceVsAnalyticsArticle ? (
               <DataScienceVsDataAnalyticsArticle />
