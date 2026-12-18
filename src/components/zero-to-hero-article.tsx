@@ -3,7 +3,7 @@ import { Link } from "react-router";
 import { blog_posts } from "virtual:content";
 import { zeroToHeroFaqs } from "../lib/zero-to-hero-faqs";
 
-const BLOG_UTM = "?utm_source=website+&utm_medium=blog&utm_campaign=organic";
+const BLOG_UTM = "?utm_source=website&utm_medium=blog&utm_campaign=organic";
 const CTA_URL = `https://course.aptechwhitefield.com/zero-to-hero/${BLOG_UTM}`;
 
 const internalLinks: Record<string, string> = {

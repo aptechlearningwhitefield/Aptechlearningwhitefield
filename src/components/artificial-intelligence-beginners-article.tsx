@@ -1,7 +1,7 @@
 import { Link } from "react-router";
 import { artificialIntelligenceBeginnersFaqs } from "../lib/artificial-intelligence-beginners-faqs";
 
-const BLOG_UTM = "?utm_source=website+&utm_medium=blog&utm_campaign=organic";
+const BLOG_UTM = "?utm_source=website&utm_medium=blog&utm_campaign=organic";
 const CAMPAIGN_URL = `https://course.aptechwhitefield.com/zero-to-hero/${BLOG_UTM}`;
 const CAMPAIGN_URL_TEXT = "https://course.aptechwhitefield.com/zero-to-hero/";
 const imageDirectory = "/assets/blog-images/artificial-intelligence_pic/";

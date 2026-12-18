@@ -1,5 +1,61 @@
 [
   {
+    "id": "bp31",
+    "slug": "data-science-business-questions",
+    "title": "Beyond the Spreadsheet: How Data Science Helps Answer Business Questions",
+    "excerpt": "Discover how data science can help examine information, identify patterns and answer practical business questions through data analysis and visualisation.",
+    "category": "Data Science",
+    "author": "Aptech Learning Whitefield Editorial Team",
+    "date": "2026-12-18",
+    "readTime": "12 min read",
+    "featured": true,
+    "tags": [
+      "Business Data Analysis",
+      "Data Interpretation",
+      "Data Visualisation",
+      "Data Preparation",
+      "Analytical Thinking"
+    ]
+  },
+  {
+    "id": "bp30",
+    "slug": "python-automation-practical-problems",
+    "title": "From Repetitive Tasks to Simple Scripts: How Python Helps Solve Practical Problems",
+    "excerpt": "Discover how Python programming concepts can be used to approach repetitive tasks, organise information and develop practical problem-solving skills.",
+    "category": "Python",
+    "author": "Aptech Learning Whitefield Editorial Team",
+    "date": "2026-12-18",
+    "readTime": "12 min read",
+    "featured": true,
+    "tags": [
+      "Python Programming",
+      "Python Automation",
+      "Coding Fundamentals",
+      "Programming Logic",
+      "Practical Python",
+      "Python Learning"
+    ]
+  },
+  {
+    "id": "bp29",
+    "slug": "beginner-guide-choosing-it-skills",
+    "title": "A Beginner’s Guide to Choosing IT Skills: Computer Basics, Python, Data and AI",
+    "excerpt": "Explore an IT for beginners course pathway through computer basics, Python, data science and AI. Understand each subject before choosing where to begin.",
+    "category": "IT Training",
+    "author": "Aptech Learning Whitefield Editorial Team",
+    "date": "2026-12-17",
+    "readTime": "12 min read",
+    "featured": true,
+    "tags": [
+      "IT Skills for Beginners",
+      "Computer Fundamentals",
+      "Python Learning",
+      "Data Science",
+      "Artificial Intelligence",
+      "Machine Learning"
+    ]
+  },
+  {
     "id": "bp28",
     "slug": "30-day-technology-learning-plan-beginners",
     "title": "Your First 30 Days in Technology: A Practical Learning Plan for Beginners",

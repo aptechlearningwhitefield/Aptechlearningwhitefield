@@ -65,6 +65,12 @@ export const courseSeoKeywords: Record<string, string> = {
 };
 
 export const blogSeoKeywords: Record<string, string> = {
+  "data-science-business-questions":
+    "data science course in whitefield, data science course in bangalore with placement, smart pro data science aptech, data science, data analysis, data visualisation",
+  "python-automation-practical-problems":
+    "python course in whitefield, python training in bangalore, aptech certified python developer, python course fees in bangalore, Python programming, Python automation, coding logic, Python functions, loops, variables, file handling, programming exercises, practical coding",
+  "beginner-guide-choosing-it-skills":
+    "it for beginners course, computer fundamentals, Python, data science, artificial intelligence",
   "30-day-technology-learning-plan-beginners":
     "it for beginners course, computer course for beginners, basic computer course in whitefield, python course in whitefield, data science course in whitefield, ai ml course in whitefield, artificial intelligence course in bangalore, computer institute in whitefield, computer classes in whitefield, it training institute near itpl, technology learning roadmap, beginner IT skills, computer fundamentals, digital literacy, programming fundamentals, Python basics, data fundamentals, artificial intelligence basics, machine learning introduction, beginner technology projects, practical computer skills",
   "artificial-intelligence-course-bangalore":
@@ -329,6 +335,39 @@ export const courseSeoMetadata: Record<string, CourseSEOMetadata> = {
 };
 
 export const blogSeoMetadata: Record<string, CourseSEOMetadata> = {
+  "data-science-business-questions": {
+    title: "Data Science Course in Whitefield: Learn to Work with Data",
+    description:
+      "Understand how data is collected, cleaned, analysed and presented. Explore practical data science concepts and what to check before choosing a course locally.",
+    ogTitle: "How Everyday Information Becomes Useful Business Insight",
+    ogDescription:
+      "From customer records to sales trends, discover the stages involved in understanding data and how beginners can start exploring this field.",
+    twitterTitle: "Can You Turn Raw Information into Clear Insights?",
+    twitterDescription:
+      "Explore data preparation, analysis and visualisation through practical examples. Learn what to look for when comparing beginner data science programmes.",
+  },
+  "python-automation-practical-problems": {
+    title: "Python Course in Whitefield: Learn Practical Coding Today",
+    description:
+      "Explore how Python simplifies repetitive tasks through scripts, logic and practical exercises. Learn what to check before choosing Python training in Bengaluru.",
+    ogTitle: "Turn Repetitive Work into Practical Python Learning",
+    ogDescription:
+      "Discover how programming concepts such as loops, conditions and functions help structure simple tasks. Explore practical examples before choosing a Python learning programme.",
+    twitterTitle: "Learn Python Through Real-World Problem Solving",
+    twitterDescription:
+      "From organising information to processing repeated tasks, explore how Python concepts work together and what to look for in practical programming education.",
+  },
+  "beginner-guide-choosing-it-skills": {
+    title: "IT for Beginners: Choose Your First Skills in AI & Data",
+    description:
+      "Explore an IT for beginners course pathway through computer basics, Python, data science and AI. Understand each subject before choosing where to begin.",
+    ogTitle: "Where Should You Begin? A Guide to Building IT Skills",
+    ogDescription:
+      "Computer knowledge, coding, data and AI each play a different role. See how these subjects relate and what to consider when planning your first steps.",
+    twitterTitle: "Computer Basics or Python First? Map Your IT Learning",
+    twitterDescription:
+      "Get a clearer view of the skills behind modern technology. This guide breaks down the starting points and helps you think through your next learning step.",
+  },
   "30-day-technology-learning-plan-beginners": {
     title: "IT for Beginners Course: A Practical 30-Day Learning Plan",
     description:

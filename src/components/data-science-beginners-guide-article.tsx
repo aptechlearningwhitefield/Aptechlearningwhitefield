@@ -1,7 +1,7 @@
 import { Link } from "react-router";
 import { dataScienceBeginnersGuideFaqs } from "../lib/data-science-beginners-guide-faqs";
 
-const BLOG_UTM = "?utm_source=website+&utm_medium=blog&utm_campaign=organic";
+const BLOG_UTM = "?utm_source=website&utm_medium=blog&utm_campaign=organic";
 const CAMPAIGN_URL = `https://course.aptechwhitefield.com/zero-to-hero/${BLOG_UTM}`;
 const imageDirectory =
   "/assets/blog-images/confusing-data-to-clear-insights_pic/";

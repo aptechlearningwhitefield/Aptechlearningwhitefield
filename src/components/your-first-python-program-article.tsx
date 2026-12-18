@@ -1,13 +1,13 @@
 import { Link } from "react-router";
 import { yourFirstPythonProgramFaqs } from "../lib/your-first-python-program-faqs";
 
-const BLOG_UTM = "?utm_source=website+&utm_medium=blog&utm_campaign=organic";
+const BLOG_UTM = "?utm_source=website&utm_medium=blog&utm_campaign=organic";
 const CAMPAIGN_URL = `https://course.aptechwhitefield.com/zero-to-hero/${BLOG_UTM}`;
 
 const internalLinks: Record<string, string> = {
   "python course in whitefield": `/blogs/python-for-beginners-whitefield${BLOG_UTM}`,
   "python training in bangalore": `/blogs/python-for-beginners-whitefield${BLOG_UTM}`,
-  "aptech certified python developer": `/courses${BLOG_UTM}`,
+  "aptech certified python developer": `/courses/python${BLOG_UTM}`,
   "python course fees in bangalore": `/courses${BLOG_UTM}`,
 };
 

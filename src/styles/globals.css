@@ -165,6 +165,10 @@
   font-weight: 700;
 }
 
+.blog-article a strong {
+  color: inherit;
+}
+
 .blog-article ul {
   margin: 0 0 1.25rem;
   padding-left: 1.5rem;
