@@ -35,12 +35,18 @@ import YourFirstPythonProgramArticle from "../../components/your-first-python-pr
 import ArtificialIntelligenceBeginnersArticle from "../../components/artificial-intelligence-beginners-article";
 import First30DaysTechnologyArticle from "../../components/first-30-days-technology-article";
 import ZeroToHeroArticle from "../../components/zero-to-hero-article";
+import BeginnerGuideChoosingItSkillsArticle from "../../components/beginner-guide-choosing-it-skills-article";
+import PythonAutomationPracticalProblemsArticle from "../../components/python-automation-practical-problems-article";
+import DataScienceBusinessQuestionsArticle from "../../components/data-science-business-questions-article";
 import { dataScienceVsFullStackDevelopmentFaqs } from "../../lib/data-science-vs-full-stack-development-faqs";
 import { dataScienceBeginnersGuideFaqs } from "../../lib/data-science-beginners-guide-faqs";
 import { yourFirstPythonProgramFaqs } from "../../lib/your-first-python-program-faqs";
 import { zeroToHeroFaqs } from "../../lib/zero-to-hero-faqs";
 import { artificialIntelligenceBeginnersFaqs } from "../../lib/artificial-intelligence-beginners-faqs";
 import { first30DaysTechnologyFaqs } from "../../lib/first-30-days-technology-faqs";
+import { beginnerItSkillsFaqs } from "../../lib/beginner-it-skills-faqs";
+import { pythonAutomationPracticalProblemsFaqs } from "../../lib/python-automation-practical-problems-faqs";
+import { dataScienceBusinessQuestionsFaqs } from "../../lib/data-science-business-questions-faqs";
 
 import { SITE_URL as site } from "../../lib/site-url";
 import { blogSeoMetadata, getBlogSeoKeywords } from "../../lib/seo-metadata";
@@ -169,8 +175,23 @@ export default function BlogDetailPage() {
     post.slug === "artificial-intelligence-course-bangalore";
   const isFirst30DaysTechnologyArticle =
     post.slug === "30-day-technology-learning-plan-beginners";
+  const isBeginnerGuideChoosingItSkillsArticle =
+    post.slug === "beginner-guide-choosing-it-skills";
+  const isPythonAutomationPracticalProblemsArticle =
+    post.slug === "python-automation-practical-problems";
+  const isDataScienceBusinessQuestionsArticle =
+    post.slug === "data-science-business-questions";
+  const blogNavigationSuffix = isDataScienceBusinessQuestionsArticle
+    ? "?utm_source=website&utm_medium=blog&utm_campaign=organic"
+    : "";
 
-  const coverImage = isFirst30DaysTechnologyArticle
+  const coverImage = isDataScienceBusinessQuestionsArticle
+    ? `${site}/assets/blog-images/how-data-science-helps answer-business questions/data-science-business-question-analysis.png`
+    : isPythonAutomationPracticalProblemsArticle
+    ? `${site}/assets/blog-images/from-repetitive-tasks-to simple-scripts/python-scripts-practical-problem-solving.png`
+    : isBeginnerGuideChoosingItSkillsArticle
+    ? `${site}/assets/blog-images/a-beginner-guide-to choosing-skills/choosing-first-it-skills-beginners.png`
+    : isFirst30DaysTechnologyArticle
     ? `${site}/assets/blog-images/your-first-30-days-in technology_pic/first-30-days-technology-learning-beginners.png`
     : isArtificialIntelligenceBeginnersArticle
     ? `${site}/assets/blog-images/artificial-intelligence_pic/artificial-intelligence-for-beginners-bangalore.png`
@@ -322,6 +343,42 @@ export default function BlogDetailPage() {
       },
     })),
   };
+  const beginnerItSkillsFaqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: beginnerItSkillsFaqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.q,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: faq.a,
+      },
+    })),
+  };
+  const pythonAutomationPracticalProblemsFaqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: pythonAutomationPracticalProblemsFaqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.q,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: faq.a,
+      },
+    })),
+  };
+  const dataScienceBusinessQuestionsFaqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: dataScienceBusinessQuestionsFaqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.q,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: faq.a,
+      },
+    })),
+  };
 
   return (
     <>
@@ -378,6 +435,21 @@ export default function BlogDetailPage() {
             {JSON.stringify(first30DaysTechnologyFaqJsonLd)}
           </script>
         )}
+        {isBeginnerGuideChoosingItSkillsArticle && (
+          <script type="application/ld+json">
+            {JSON.stringify(beginnerItSkillsFaqJsonLd)}
+          </script>
+        )}
+        {isPythonAutomationPracticalProblemsArticle && (
+          <script type="application/ld+json">
+            {JSON.stringify(pythonAutomationPracticalProblemsFaqJsonLd)}
+          </script>
+        )}
+        {isDataScienceBusinessQuestionsArticle && (
+          <script type="application/ld+json">
+            {JSON.stringify(dataScienceBusinessQuestionsFaqJsonLd)}
+          </script>
+        )}
       </Helmet>
 
       <main>
@@ -385,7 +457,7 @@ export default function BlogDetailPage() {
         <div className="bg-white border-b border-slate-100 sticky top-0 z-10">
           <div className="container mx-auto px-4 py-4">
             <Link
-              to="/blogs"
+              to={`/blogs${blogNavigationSuffix}`}
               className="inline-flex items-center gap-2 text-primary font-semibold hover:gap-3 transition-all group"
             >
               <ArrowLeft
@@ -404,11 +476,11 @@ export default function BlogDetailPage() {
               aria-label="Breadcrumb"
               className="mb-6 text-sm text-slate-500"
             >
-              <Link to="/" className="hover:text-primary">
+              <Link to={`/${blogNavigationSuffix}`} className="hover:text-primary">
                 Home
               </Link>
               <span aria-hidden="true"> / </span>
-              <Link to="/blogs" className="hover:text-primary">
+              <Link to={`/blogs${blogNavigationSuffix}`} className="hover:text-primary">
                 Blog
               </Link>
               <span aria-hidden="true"> / </span>
@@ -462,6 +534,30 @@ export default function BlogDetailPage() {
                 <span>{post.readTime}</span>
               </div>
             </div>
+            {isBeginnerGuideChoosingItSkillsArticle && (
+              <p className="mt-4 max-w-3xl text-sm text-slate-600">
+                The Aptech Learning Whitefield Editorial Team develops
+                educational content to help learners understand technology
+                subjects, explore IT learning options and make informed
+                decisions about their learning journey.
+              </p>
+            )}
+            {isPythonAutomationPracticalProblemsArticle && (
+              <p className="mt-4 max-w-3xl text-sm text-slate-600">
+                The Aptech Learning Whitefield Editorial Team develops educational
+                content to help learners understand programming concepts, explore
+                technology subjects and make informed decisions about their
+                learning journey.
+              </p>
+            )}
+            {isDataScienceBusinessQuestionsArticle && (
+              <p className="mt-4 max-w-3xl text-sm text-slate-600">
+                The Aptech Learning Whitefield Editorial Team develops
+                educational content to help learners understand technology
+                subjects, explore data-related concepts and make informed
+                decisions about their learning journey.
+              </p>
+            )}
           </div>
         </section>
 
@@ -483,7 +579,13 @@ export default function BlogDetailPage() {
                 className="mb-8 h-auto w-full rounded-xl"
               />
             )}
-            {isFirst30DaysTechnologyArticle ? (
+            {isDataScienceBusinessQuestionsArticle ? (
+              <DataScienceBusinessQuestionsArticle />
+            ) : isPythonAutomationPracticalProblemsArticle ? (
+              <PythonAutomationPracticalProblemsArticle />
+            ) : isBeginnerGuideChoosingItSkillsArticle ? (
+              <BeginnerGuideChoosingItSkillsArticle />
+            ) : isFirst30DaysTechnologyArticle ? (
               <First30DaysTechnologyArticle />
             ) : isArtificialIntelligenceBeginnersArticle ? (
               <ArtificialIntelligenceBeginnersArticle />
@@ -610,14 +712,14 @@ export default function BlogDetailPage() {
 
                   <div className="flex flex-wrap justify-center gap-4">
                     <Link
-                      to="/courses"
+                      to={`/courses${blogNavigationSuffix}`}
                       className="inline-flex items-center gap-2 bg-primary text-white font-semibold px-6 py-3 rounded-lg hover:bg-blue-700 transition-colors"
                     >
                       Explore Our Courses <ArrowRight size={16} />
                     </Link>
 
                     <Link
-                      to="/contact"
+                      to={`/contact${blogNavigationSuffix}`}
                       className="inline-flex items-center gap-2 bg-slate-200 text-slate-900 font-semibold px-6 py-3 rounded-lg hover:bg-slate-300 transition-colors"
                     >
                       Get Free Counselling
@@ -644,14 +746,14 @@ export default function BlogDetailPage() {
 
             <div className="flex flex-wrap justify-center gap-4">
               <Link
-                to="/courses"
+                to={`/courses${blogNavigationSuffix}`}
                 className="inline-flex items-center gap-2 bg-white text-primary font-bold px-8 py-4 rounded-lg hover:bg-blue-50 transition-all hover:shadow-lg"
               >
                 Start Your Course <ArrowRight size={18} />
               </Link>
 
               <Link
-                to="/contact"
+                to={`/contact${blogNavigationSuffix}`}
                 className="inline-flex items-center gap-2 bg-blue-600 text-white font-bold px-8 py-4 rounded-lg border-2 border-white hover:bg-blue-700 transition-all"
               >
                 Schedule a Consultation

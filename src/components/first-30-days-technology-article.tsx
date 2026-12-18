@@ -1,7 +1,7 @@
 import { Link } from "react-router";
 import { first30DaysTechnologyFaqs } from "../lib/first-30-days-technology-faqs";
 
-const BLOG_UTM = "?utm_source=website+&utm_medium=blog&utm_campaign=organic";
+const BLOG_UTM = "?utm_source=website&utm_medium=blog&utm_campaign=organic";
 const CAMPAIGN_URL = `https://course.aptechwhitefield.com/zero-to-hero/${BLOG_UTM}`;
 const imageDirectory =
   "/assets/blog-images/your-first-30-days-in technology_pic/";

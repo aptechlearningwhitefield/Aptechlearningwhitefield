@@ -14,6 +14,12 @@ const categoryColors: Record<string, string> = {
   "IT Training": "bg-cyan-50 text-cyan-700",
 };
 const blogCoverImages: Record<string, string> = {
+  "data-science-business-questions":
+    "/assets/blog-images/how-data-science-helps answer-business questions/data-science-business-question-analysis.png",
+  "python-automation-practical-problems":
+    "/assets/blog-images/from-repetitive-tasks-to simple-scripts/python-scripts-practical-problem-solving.png",
+  "beginner-guide-choosing-it-skills":
+    "/assets/blog-images/a-beginner-guide-to choosing-skills/choosing-first-it-skills-beginners.png",
   "30-day-technology-learning-plan-beginners":
     "/assets/blog-images/your-first-30-days-in technology_pic/first-30-days-technology-learning-beginners.png",
   "artificial-intelligence-course-bangalore":
@@ -64,6 +70,12 @@ const blogCoverImages: Record<string, string> = {
     "/assets/blog-images/how-bcom-graduates-it-career/bcom-graduate-exploring-it-career.png",
   "which-computer-course-is-best-after-12th":
     "/assets/blog-images/computer-course-after-12th/computer-course-after-12th-career-guide.webp",
+};
+const blogCoverImageAlts: Record<string, string> = {
+  "data-science-business-questions":
+    "Learner examining business records and charts to understand data science.",
+  "beginner-guide-choosing-it-skills":
+    "Beginner exploring computer basics, Python, data science and artificial intelligence learning options.",
 };
 const jsonLd = {
   "@context": "https://schema.org",
@@ -205,7 +217,7 @@ export default function BlogPage() {
                   {blogCoverImages[post.slug] ? (
                     <img
                       src={blogCoverImages[post.slug]}
-                      alt={post.title}
+                      alt={blogCoverImageAlts[post.slug] ?? post.title}
                       className="w-full h-40 object-cover"
                       loading="lazy"
                       width={1200}
@@ -298,7 +310,7 @@ export default function BlogPage() {
                   {blogCoverImages[post.slug] ? (
                     <img
                       src={blogCoverImages[post.slug]}
-                      alt={post.title}
+                      alt={blogCoverImageAlts[post.slug] ?? post.title}
                       className="w-16 h-16 rounded-xl object-cover shrink-0"
                       loading="lazy"
                       width={64}
