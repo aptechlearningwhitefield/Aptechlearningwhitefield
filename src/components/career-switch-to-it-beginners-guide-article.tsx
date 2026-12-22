@@ -57,12 +57,7 @@ export default function CareerSwitchToItBeginnersGuideArticle() {
       </p>
 
       <p>
-        The IT industry includes different career directions, such as software
-        development, data analytics, cloud computing, cybersecurity and
-        artificial intelligence. Each path requires a different combination of
-        technical knowledge, practical experience and problem-solving ability.
-        The important step is to identify a suitable starting point instead of
-        trying to learn every technology at once.
+        The IT industry includes different career directions, such as software development, data analytics, cloud computing and artificial intelligence. Each path requires a different combination of technical knowledge, practical experience and problem-solving ability. The important step is to identify a suitable starting point instead of trying to learn every technology at once.
       </p>
 
       <p>
@@ -235,30 +230,9 @@ export default function CareerSwitchToItBeginnersGuideArticle() {
         their interests and the requirements of the roles they want to explore.
       </p>
 
-      <h3>E. Cybersecurity</h3>
+      
 
-      <p>
-        Cybersecurity focuses on protecting systems, networks, applications and
-        information from digital threats.
-      </p>
-
-      <p>A beginner learning path may include:</p>
-
-      <ul>
-        <li>Computer and networking fundamentals</li>
-        <li>Operating-system concepts</li>
-        <li>Security principles</li>
-        <li>Authentication and access control</li>
-        <li>Basic scripting</li>
-        <li>Safe, supervised practical exercises</li>
-      </ul>
-
-      <p>
-        Security tools should only be practised in authorised learning
-        environments or on systems you have permission to test.
-      </p>
-
-      <h3>F. Artificial Intelligence and Machine Learning</h3>
+      <h3>E. Artificial Intelligence and Machine Learning</h3>
 
       <p>
         Artificial intelligence and machine learning involve developing systems
@@ -397,10 +371,6 @@ export default function CareerSwitchToItBeginnersGuideArticle() {
         <li>
           Cloud learners can understand networking, operating systems and cloud
           concepts.
-        </li>
-        <li>
-          Cybersecurity learners can study networking, Linux and security
-          principles.
         </li>
       </ul>
 
@@ -542,11 +512,6 @@ export default function CareerSwitchToItBeginnersGuideArticle() {
             <td>Basic cloud storage exercise</td>
             <td>Cloud fundamentals and access controls</td>
           </tr>
-          <tr>
-            <td>Cybersecurity</td>
-            <td>Sample log analysis</td>
-            <td>Log review and security awareness</td>
-          </tr>
         </tbody>
       </table>
 
@@ -685,11 +650,6 @@ export default function CareerSwitchToItBeginnersGuideArticle() {
         services included in your learning path.
       </p>
 
-      <p>
-        For cybersecurity roles, prepare to explain networking fundamentals,
-        access control, security principles and safe practical exercises.
-      </p>
-
       <p>Also practise answering questions such as:</p>
 
       <ul>
@@ -752,10 +712,7 @@ export default function CareerSwitchToItBeginnersGuideArticle() {
       </p>
 
       <p>
-        Aptech Learning Whitefield lists technology programmes covering areas
-        such as AI and Machine Learning, Data Science, Data Analytics and Power
-        BI, Python Programming, Cybersecurity, Full Stack Development, Cloud
-        Computing and Microsoft Technologies.
+        Aptech Learning Whitefield lists technology programmes covering areas such as AI and Machine Learning, Data Science, Data Analytics and Power BI, Python Programming, Full Stack Development, Cloud Computing and Microsoft Technologies.
       </p>
 
       <p>
@@ -821,10 +778,7 @@ export default function CareerSwitchToItBeginnersGuideArticle() {
       <h3>2. What is the best course for a career switch to IT?</h3>
 
       <p>
-        There is no single best course for everyone. Python programming, data
-        analytics, full stack development, cloud computing and cybersecurity are
-        possible learning directions. Compare their curricula and practical
-        requirements before choosing.
+       There is no single best course for everyone. Python programming, data analytics, full stack development and cloud computing are possible learning directions. Compare their curricula and practical requirements before choosing.
       </p>
 
       <h3>3. Do I need a computer science degree to work in IT?</h3>
@@ -841,8 +795,7 @@ export default function CareerSwitchToItBeginnersGuideArticle() {
       <p>
         The <strong>skills needed to get it job in bangalore</strong> depend on
         the role. Programming, databases, data analysis, networking, cloud
-        fundamentals, cybersecurity concepts and communication may be relevant
-        in different combinations.
+        fundamentals and communication may be relevant in different combinations.
       </p>
 
       <h3>5. Can a beginner learn programming?</h3>

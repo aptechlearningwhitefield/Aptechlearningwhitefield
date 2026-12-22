@@ -54,11 +54,7 @@ export default function StartingItCareerBangaloreArticle() {
         </p>
 
         <p>
-          However, starting in technology can feel confusing. Should you learn
-          Python, choose data analytics, study full stack development, or
-          explore cloud computing and cybersecurity? The right option depends on
-          the type of work you enjoy, your existing knowledge and the skills
-          required for the roles you want to pursue.
+          However, starting in technology can feel confusing. Should you learn Python, choose data analytics, study full stack development, or explore cloud computing? The right option depends on the type of work you enjoy, your existing knowledge and the skills required for the roles you want to pursue.
         </p>
 
         <p>
@@ -86,12 +82,7 @@ export default function StartingItCareerBangaloreArticle() {
         <h2>Which IT Course Should You Consider in Bangalore?</h2>
 
         <p>
-          There is no single IT course that guarantees the most job
-          opportunities in Bangalore. Python, data analytics, full stack
-          development, cloud computing, cybersecurity and AI-related programmes
-          lead towards different types of work. Compare their required skills,
-          beginner suitability and project opportunities, then choose a learning
-          path that matches your interests and career direction.
+          There is no single IT course that guarantees the most job opportunities in Bangalore. Python, data analytics, full stack development, cloud computing and AI-related programmes lead towards different types of work. Compare their required skills, beginner suitability and project opportunities, then choose a learning path that matches your interests and career direction.
         </p>
 
         <h2>1. Understand the Different IT Career Paths</h2>
@@ -235,41 +226,6 @@ export default function StartingItCareerBangaloreArticle() {
         administration, deployment and technical operations.
       </p>
 
-      <h3>Cybersecurity</h3>
-
-      <p>
-        Cybersecurity focuses on protecting systems, networks, applications and
-        information from security threats.
-      </p>
-
-      <ArticleImage
-        src={images.cybersecurity}
-        alt="Cybersecurity analyst reviewing network activity and security monitoring screens"
-        caption="Cybersecurity learning includes understanding networks, monitoring activity and investigating potential risks."
-      />
-      <p>Relevant learning areas include:</p>
-
-      <ul>
-        <li>Networking fundamentals.</li>
-        <li>Linux basics.</li>
-        <li>Security tools and system monitoring.</li>
-        <li>Web application security.</li>
-        <li>Vulnerability assessment concepts.</li>
-        <li>Incident response fundamentals.</li>
-      </ul>
-
-      <p>
-        <strong>Example project:</strong> Set up a controlled practice
-        environment and document a basic security assessment of a test
-        application. Only use systems you own or have explicit permission to
-        test.
-      </p>
-
-      <p>
-        This pathway may interest learners who enjoy investigation,
-        troubleshooting and understanding how digital systems can be protected.
-      </p>
-
       <h3>AI and Machine Learning</h3>
 
       <p>
@@ -343,12 +299,6 @@ export default function StartingItCareerBangaloreArticle() {
             <td>AWS or Azure fundamentals, networking</td>
             <td>Cloud-hosted website</td>
             <td>Cloud Support, Cloud Engineer pathway</td>
-          </tr>
-          <tr>
-            <td>Cybersecurity</td>
-            <td>Networking, Linux, security tools</td>
-            <td>Controlled security lab</td>
-            <td>Security Analyst, SOC Analyst pathway</td>
           </tr>
           <tr>
             <td>AI and Machine Learning</td>
@@ -456,11 +406,6 @@ export default function StartingItCareerBangaloreArticle() {
             <td>Networking and cloud basics</td>
           </tr>
           <tr>
-            <td>Interested in digital safety</td>
-            <td>Cybersecurity</td>
-            <td>Networking, Linux and security foundations</td>
-          </tr>
-          <tr>
             <td>Interested in mathematics and intelligent systems</td>
             <td>AI and Machine Learning</td>
             <td>Python, statistics and data preparation</td>
@@ -552,8 +497,7 @@ export default function StartingItCareerBangaloreArticle() {
 
       <h3>Step 1: Choose One Direction</h3>
       <p>
-        Select one area to explore first: data analytics, programming, full
-        stack development, cloud, cybersecurity or AI and machine learning.
+       Select one area to explore first: data analytics, programming, full stack development, cloud or AI and machine learning.
       </p>
 
       <h3>Step 2: Learn the Fundamentals</h3>
@@ -592,12 +536,7 @@ export default function StartingItCareerBangaloreArticle() {
       <h2>7. Explore IT Learning Options at Aptech Learning Whitefield</h2>
 
       <p>
-        Aptech Learning Whitefield lists technology programmes across areas such
-        as AI and Machine Learning, Data Science, Data Analytics and Power BI,
-        Python Programming, Full Stack Development, Cybersecurity and Cloud
-        Computing. The published course information includes programme
-        descriptions, learning areas and eligibility details. Review the current
-        syllabus and course page before making a decision.
+       Aptech Learning Whitefield lists technology programmes across areas such as AI and Machine Learning, Data Science, Data Analytics and Power BI, Python Programming, Full Stack Development and Cloud Computing. The published course information includes programme descriptions, learning areas and eligibility details. Review the current syllabus and course page before making a decision.
       </p>
 
       <p>Some examples from the published course catalogue include:</p>
@@ -614,10 +553,6 @@ export default function StartingItCareerBangaloreArticle() {
         <li>
           <strong>Full Stack Python Development:</strong> Includes front-end
           development, ReactJS, Python and Django.
-        </li>
-        <li>
-          <strong>Cybersecurity:</strong> Covers networking fundamentals, Linux
-          and security topics.
         </li>
         <li>
           <strong>AI and Machine Learning:</strong> Includes Python, statistics,
@@ -699,10 +634,7 @@ export default function StartingItCareerBangaloreArticle() {
 
       <h3>1. Which course has more job opportunities in Bangalore?</h3>
       <p>
-        There is no universally highest-opportunity course. Data analytics,
-        software development, cloud computing, cybersecurity and AI-related
-        fields lead to different roles. Compare current job descriptions and
-        choose according to your skills and interests.
+        There is no universally highest-opportunity course. Data analytics, software development, cloud computing and AI-related fields lead to different roles. Compare current job descriptions and choose according to your skills and interests.
       </p>
 
       <h3>2. Can a fresher start an IT career in Bangalore?</h3>

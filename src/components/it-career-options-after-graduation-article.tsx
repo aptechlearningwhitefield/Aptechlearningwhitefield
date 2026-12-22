@@ -45,10 +45,7 @@ export default function ItCareerOptionsAfterGraduationArticle() {
         career direction.
       </p>
       <p>
-        For graduates interested in technology, the IT industry offers several
-        learning paths to investigate. Programming, data analytics, cloud
-        computing and cybersecurity are different areas, each involving its own
-        skills and responsibilities.
+        For graduates interested in technology, the IT industry offers several learning paths to investigate. Programming, data analytics and cloud computing are different areas, each involving its own skills and responsibilities.
       </p>
       <p>
         Your graduation subject does not necessarily have to limit your future
@@ -73,12 +70,7 @@ export default function ItCareerOptionsAfterGraduationArticle() {
 
       <h2>Which IT Course Should You Choose After Graduation?</h2>
       <p>
-        The right IT course depends on your educational background, interests
-        and career goals. BCom graduates may explore data analytics, BA
-        graduates can begin with computer fundamentals or web technologies, and
-        BSc graduates may consider programming, cloud computing or
-        cybersecurity. Compare course syllabuses, prerequisites and practical
-        learning before making a decision.
+       The right IT course depends on your educational background, interests and career goals. BCom graduates may explore data analytics, BA graduates can begin with computer fundamentals or web technologies, and BSc graduates may consider programming or cloud computing. Compare course syllabuses, prerequisites and practical learning before making a decision.
       </p>
 
       <h2>Why Are Graduates Exploring IT Career Options?</h2>
@@ -205,26 +197,6 @@ export default function ItCareerOptionsAfterGraduationArticle() {
         systems, so review the prerequisites before enrolling.
       </p>
 
-      <h3>4. Cybersecurity</h3>
-      <p>
-        Cybersecurity focuses on protecting computer systems, networks,
-        applications and information.
-      </p>
-      <p>Learners interested in system security may explore areas such as:</p>
-      <ul>
-        <li>Networking fundamentals</li>
-        <li>Operating system concepts</li>
-        <li>Security principles</li>
-        <li>Linux basics</li>
-        <li>Vulnerability awareness</li>
-        <li>Security monitoring</li>
-        <li>Safe practical exercises</li>
-      </ul>
-      <p>
-        Cybersecurity training should include responsible practice in
-        authorised environments.
-      </p>
-
       <h3>5. Digital Productivity and Computer Fundamentals</h3>
       <p>
         Not everyone needs to begin with advanced technical subjects. Computer
@@ -340,7 +312,6 @@ export default function ItCareerOptionsAfterGraduationArticle() {
         <li>Data analytics</li>
         <li>Data science</li>
         <li>Cloud computing</li>
-        <li>Cybersecurity</li>
         <li>Software development</li>
       </ul>
       <p>
@@ -463,12 +434,6 @@ export default function ItCareerOptionsAfterGraduationArticle() {
               <td className="border border-slate-200 p-3">
                 Networking and cloud fundamentals
               </td>
-            </tr>
-            <tr>
-              <td className="border border-slate-200 p-3">
-                Protecting digital systems
-              </td>
-              <td className="border border-slate-200 p-3">Cybersecurity</td>
             </tr>
             <tr>
               <td className="border border-slate-200 p-3">
@@ -685,9 +650,7 @@ export default function ItCareerOptionsAfterGraduationArticle() {
       <h2>FAQs</h2>
       <h3>1. Which IT course is suitable after graduation?</h3>
       <p>
-        The right course depends on your interests and existing knowledge.
-        Graduates can explore programming, data analytics, cloud computing,
-        cybersecurity or computer fundamentals.
+        The right course depends on your interests and existing knowledge. Graduates can explore programming, data analytics, cloud computing or computer fundamentals.
       </p>
 
       <h3>2. What is the best IT course after BCom?</h3>
@@ -706,9 +669,7 @@ export default function ItCareerOptionsAfterGraduationArticle() {
 
       <h3>4. What is the best IT course after BSc?</h3>
       <p>
-        Depending on their specialisation and technical background, BSc
-        graduates may explore programming, data analytics, cloud computing or
-        cybersecurity.
+        Depending on their specialisation and technical background, BSc graduates may explore programming, data analytics or cloud computing.
       </p>
 
       <h3>5. Can a non-IT graduate switch to an IT career?</h3>

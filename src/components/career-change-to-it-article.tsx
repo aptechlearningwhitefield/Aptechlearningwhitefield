@@ -100,11 +100,6 @@ export default function CareerChangeToItArticle() {
           databases, analytics tools and software applications.
         </li>
         <li>
-          <strong>Explore different career paths:</strong> Technology includes
-          areas such as software development, Data Analytics, cybersecurity and
-          business intelligence.
-        </li>
-        <li>
           <strong>Build on existing experience:</strong> Knowledge of finance,
           communication, sales, development or administration can complement
           technology skills.
@@ -160,10 +155,6 @@ export default function CareerChangeToItArticle() {
           <tr>
             <td>Managing and analysing business information</td>
             <td>Excel, SQL and Power BI</td>
-          </tr>
-          <tr>
-            <td>Protecting computer systems</td>
-            <td>Cybersecurity fundamentals</td>
           </tr>
         </tbody>
       </table>
@@ -356,33 +347,6 @@ export default function CareerChangeToItArticle() {
         advanced topics.
       </p>
 
-      <h2>5. Cybersecurity: Understand Digital Security</h2>
-
-      <p>
-        Cybersecurity focuses on protecting computer systems, networks,
-        applications and information from security threats. It may be worth
-        exploring if you are interested in computer systems, problem-solving and
-        digital safety.
-      </p>
-
-      <p>Beginner learning areas can include:</p>
-
-      <ul>
-        <li>Computer networking fundamentals</li>
-        <li>Operating system basics</li>
-        <li>Linux fundamentals</li>
-        <li>Information security concepts</li>
-        <li>Common cybersecurity threats</li>
-        <li>Security monitoring and awareness</li>
-      </ul>
-
-      <p>
-        More advanced topics may include ethical hacking, vulnerability
-        assessment and incident response. Before choosing a cybersecurity
-        programme, check its prerequisites and practical syllabus. Some
-        specialised topics require a foundation in networking and operating
-        systems.
-      </p>
 
       <h2>How to Choose Between Short-Term and Long-Term IT Courses</h2>
 
@@ -499,11 +463,6 @@ export default function CareerChangeToItArticle() {
           and areas of interest.
         </li>
         <li>
-          <strong>Choose a technology career direction:</strong> Decide whether
-          you want to explore programming, Data Analytics, Full Stack
-          Development, cybersecurity or another area.
-        </li>
-        <li>
           <strong>Research suitable courses:</strong> Compare the syllabus,
           eligibility, course duration, learning format and practical
           components.
@@ -605,11 +564,7 @@ export default function CareerChangeToItArticle() {
       <h2>Take the First Step Towards Your IT Career</h2>
 
       <p>
-        A career transition into technology starts with understanding your
-        interests and identifying the skills you need to develop. Whether you
-        are interested in Data Analytics, Python Programming, Full Stack
-        Development, AI or cybersecurity, a structured learning path can help
-        you build your technical foundation.
+       A career transition into technology starts with understanding your interests and identifying the skills you need to develop. Whether you are interested in Data Analytics, Python Programming, Full Stack Development or AI, a structured learning path can help you build your technical foundation.
       </p>
 
       <p>

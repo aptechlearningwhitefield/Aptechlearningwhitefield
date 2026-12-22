@@ -14,6 +14,8 @@ const categoryColors: Record<string, string> = {
   "IT Training": "bg-cyan-50 text-cyan-700",
 };
 const blogCoverImages: Record<string, string> = {
+  "how-artificial-intelligence-works-beginners-guide":
+    "/assets/blog-images/how-artificial-intelligence-works/artificial-intelligence-everyday-life-beginners.png",
   "data-science-business-questions":
     "/assets/blog-images/how-data-science-helps answer-business questions/data-science-business-question-analysis.png",
   "python-automation-practical-problems":
@@ -26,6 +28,8 @@ const blogCoverImages: Record<string, string> = {
     "/assets/blog-images/artificial-intelligence_pic/artificial-intelligence-for-beginners-bangalore.png",
   "data-science-vs-full-stack-development":
     "/assets/blog-images/data-science-vs-full-stack-development_pic/data-science-vs-full-stack-development-guide.png",
+  "from-data-insights-to-digital-products":
+    "/assets/blog-images/from-data-insights-to-digital-products/data-science-raw-data-to-business-insights.png",
   "data-science-beginners-guide":
     "/assets/blog-images/confusing-data-to-clear-insights_pic/raw-data-to-organised-dataset-data-science.png",
   "your-first-python-program":
