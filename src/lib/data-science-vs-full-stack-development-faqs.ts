@@ -1,4 +1,4 @@
-export const dataScienceVsFullStackDevelopmentFaqs = [
+﻿export const dataScienceVsFullStackDevelopmentFaqs = [
   {
     q: "What is the main difference between data science and full stack development?",
     a: "Data science focuses on analysing data and identifying patterns. Full stack development focuses on building software applications using frontend, backend and database components.",

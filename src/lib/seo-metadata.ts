@@ -65,6 +65,10 @@ export const courseSeoKeywords: Record<string, string> = {
 };
 
 export const blogSeoKeywords: Record<string, string> = {
+  "how-artificial-intelligence-works-beginners-guide":
+    "artificial intelligence course in bangalore, artificial intelligence, AI basics, machine learning, AI learning",
+  "from-data-insights-to-digital-products":
+    "data science vs full stack development, data analysis, data visualisation, programming, web application development, frontend development, backend development, database management, problem-solving, technology learning paths",
   "data-science-business-questions":
     "data science course in whitefield, data science course in bangalore with placement, smart pro data science aptech, data science, data analysis, data visualisation",
   "python-automation-practical-problems":
@@ -390,6 +394,17 @@ export const blogSeoMetadata: Record<string, CourseSEOMetadata> = {
     twitterDescription:
       "A practical introduction to AI for beginners, from everyday examples and foundational skills to choosing a suitable course and learning environment.",
   },
+  "how-artificial-intelligence-works-beginners-guide": {
+    title: "Artificial Intelligence Course in Bangalore: Beginner Guide",
+    description:
+      "Understand how artificial intelligence works, where it is used and what beginners should learn before exploring AI education in Bangalore, with simple examples.",
+    ogTitle: "How AI Moves from Data to Everyday Decisions",
+    ogDescription:
+      "From voice assistants to recommendation systems, discover how artificial intelligence uses information to perform tasks and support everyday experiences.",
+    twitterTitle: "What Actually Happens When You Use Artificial Intelligence?",
+    twitterDescription:
+      "Explore AI basics, everyday examples, machine learning and responsible use in a clear guide for people beginning their technology learning journey.",
+  },
   "data-science-vs-full-stack-development": {
     title: "Data Science vs Full Stack Development: A Beginner Guide",
     description:
@@ -400,6 +415,17 @@ export const blogSeoMetadata: Record<string, CourseSEOMetadata> = {
     twitterTitle: "Should You Work with Data or Build Applications?",
     twitterDescription:
       "See how data science and full stack development differ in day-to-day work, foundational skills and learning priorities for beginners.",
+  },
+  "from-data-insights-to-digital-products": {
+    title: "Data Science vs Full Stack Development: A Beginner’s Guide",
+    description:
+      "Compare data science and full stack development by the work involved, skills to explore and questions to ask before choosing a learning path in technology.",
+    ogTitle: "Two Ways to Build a Future in Technology: Data or Development",
+    ogDescription:
+      "One path explores information to find meaningful insights. Another turns ideas into functional digital applications. Understand what makes these learning paths different.",
+    twitterTitle: "Which Tech Path Matches the Way You Like to Solve Problems?",
+    twitterDescription:
+      "Compare data-focused problem-solving with building web applications. Understand the differences and questions to consider before choosing a direction.",
   },
   "data-science-beginners-guide": {
     title: "Data Science Course in Whitefield: Beginner Learning Guide",

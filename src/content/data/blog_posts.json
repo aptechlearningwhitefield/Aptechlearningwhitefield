@@ -1,5 +1,43 @@
 [
   {
+    "id": "bp33",
+    "slug": "how-artificial-intelligence-works-beginners-guide",
+    "title": "How Artificial Intelligence Works: A Beginner’s Guide to Everyday AI",
+    "excerpt": "Artificial Intelligence is becoming part of everyday digital experiences. This beginner-friendly guide explains how AI works, where it is used and the concepts behind common AI applications.",
+    "category": "AI & Machine Learning",
+    "author": "Aptech Learning Whitefield Editorial Team",
+    "date": "2026-12-22",
+    "readTime": "12 min read",
+    "featured": true,
+    "tags": [
+      "Artificial Intelligence for Beginners",
+      "Machine Learning Basics",
+      "AI Applications",
+      "Technology Education",
+      "Beginner IT Learning"
+    ]
+  },
+  {
+    "id": "bp32",
+    "slug": "from-data-insights-to-digital-products",
+    "title": "From Data Insights to Digital Products: Understanding Two IT Paths",
+    "excerpt": "Data Science and Full Stack Development offer different ways to work with technology. Explore their roles, learning activities and practical differences in this beginner-friendly comparison.",
+    "category": "Data Science",
+    "author": "Aptech Learning Whitefield Editorial Team",
+    "date": "2026-12-22",
+    "readTime": "10 min read",
+    "featured": true,
+    "tags": [
+      "Data Science vs Full Stack Development",
+      "Data Science",
+      "Full Stack Development",
+      "IT Learning",
+      "Programming",
+      "Technology Skills",
+      "Beginner Career Guidance"
+    ]
+  },
+  {
     "id": "bp31",
     "slug": "data-science-business-questions",
     "title": "Beyond the Spreadsheet: How Data Science Helps Answer Business Questions",

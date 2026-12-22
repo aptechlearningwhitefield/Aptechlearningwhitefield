@@ -2,7 +2,7 @@
   "hero": {
     "badge": "Corporate Training Solutions",
     "title": "Upskill Your Team with Industry-Ready IT Training",
-    "subtitle": "Customized, instructor-led training programs for corporates in Bangalore. From AI & Data Science to Cybersecurity and Cloud — we train your workforce for tomorrow's challenges.",
+    "subtitle": "Customized, instructor-led training programs for corporates in Bangalore. From AI & Data Science to Cloud — we train your workforce for tomorrow's challenges.",
     "cta1": "Request a Proposal",
     "cta2": "Call Us Now"
   },
@@ -93,14 +93,7 @@
       "duration": "4–5 Days",
       "level": "Intermediate"
     },
-    {
-      "id": "p5",
-      "category": "Security & Cloud",
-      "title": "Cybersecurity Essentials",
-      "desc": "Protect your organization from threats. Covers network security, ethical hacking basics, VAPT, and compliance.",
-      "duration": "3–5 Days",
-      "level": "Beginner–Intermediate"
-    },
+    
     {
       "id": "p6",
       "category": "Security & Cloud",

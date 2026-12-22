@@ -31,6 +31,8 @@ import CareerSwitchToItBeginnersGuideArticle from "../../components/career-switc
 import ShortTermItTrainingWhitefieldArticle from "../../components/short-term-it-training-whitefield-article";
 import DataScienceBeginnersGuideArticle from "../../components/data-science-beginners-guide-article";
 import DataScienceVsFullStackDevelopmentArticle from "../../components/data-science-vs-full-stack-development-article";
+import FromDataInsightsToDigitalProductsArticle from "../../components/from-data-insights-to-digital-products-article";
+import HowArtificialIntelligenceWorksArticle from "../../components/how-artificial-intelligence-works-article";
 import YourFirstPythonProgramArticle from "../../components/your-first-python-program-article";
 import ArtificialIntelligenceBeginnersArticle from "../../components/artificial-intelligence-beginners-article";
 import First30DaysTechnologyArticle from "../../components/first-30-days-technology-article";
@@ -39,6 +41,8 @@ import BeginnerGuideChoosingItSkillsArticle from "../../components/beginner-guid
 import PythonAutomationPracticalProblemsArticle from "../../components/python-automation-practical-problems-article";
 import DataScienceBusinessQuestionsArticle from "../../components/data-science-business-questions-article";
 import { dataScienceVsFullStackDevelopmentFaqs } from "../../lib/data-science-vs-full-stack-development-faqs";
+import { fromDataInsightsToDigitalProductsFaqs } from "../../lib/from-data-insights-to-digital-products-faqs";
+import { howArtificialIntelligenceWorksFaqs } from "../../lib/how-artificial-intelligence-works-faqs";
 import { dataScienceBeginnersGuideFaqs } from "../../lib/data-science-beginners-guide-faqs";
 import { yourFirstPythonProgramFaqs } from "../../lib/your-first-python-program-faqs";
 import { zeroToHeroFaqs } from "../../lib/zero-to-hero-faqs";
@@ -167,6 +171,10 @@ export default function BlogDetailPage() {
     post.slug === "data-science-beginners-guide";
   const isDataScienceVsFullStackDevelopmentArticle =
     post.slug === "data-science-vs-full-stack-development";
+  const isFromDataInsightsToDigitalProductsArticle =
+    post.slug === "from-data-insights-to-digital-products";
+  const isHowArtificialIntelligenceWorksArticle =
+    post.slug === "how-artificial-intelligence-works-beginners-guide";
   const isYourFirstPythonProgramArticle =
     post.slug === "your-first-python-program";
   const isZeroToHeroArticle =
@@ -197,6 +205,10 @@ export default function BlogDetailPage() {
     ? `${site}/assets/blog-images/artificial-intelligence_pic/artificial-intelligence-for-beginners-bangalore.png`
     : isDataScienceVsFullStackDevelopmentArticle
     ? `${site}/assets/blog-images/data-science-vs-full-stack-development_pic/data-science-vs-full-stack-development-guide.png`
+    : isFromDataInsightsToDigitalProductsArticle
+    ? `${site}/assets/blog-images/from-data-insights-to-digital-products/data-science-raw-data-to-business-insights.png`
+    : isHowArtificialIntelligenceWorksArticle
+    ? `${site}/assets/blog-images/how-artificial-intelligence-works/artificial-intelligence-everyday-life-beginners.png`
     : isDataScienceBeginnersGuideArticle
     ? `${site}/assets/blog-images/confusing-data-to-clear-insights_pic/raw-data-to-organised-dataset-data-science.png`
     : isYourFirstPythonProgramArticle
@@ -319,6 +331,30 @@ export default function BlogDetailPage() {
       },
     })),
   };
+  const fromDataInsightsToDigitalProductsFaqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: fromDataInsightsToDigitalProductsFaqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.q,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: faq.a,
+      },
+    })),
+  };
+  const howArtificialIntelligenceWorksFaqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: howArtificialIntelligenceWorksFaqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.q,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: faq.a,
+      },
+    })),
+  };
   const artificialIntelligenceBeginnersFaqJsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -423,6 +459,16 @@ export default function BlogDetailPage() {
         {isDataScienceVsFullStackDevelopmentArticle && (
           <script type="application/ld+json">
             {JSON.stringify(dataScienceVsFullStackDevelopmentFaqJsonLd)}
+          </script>
+        )}
+        {isFromDataInsightsToDigitalProductsArticle && (
+          <script type="application/ld+json">
+            {JSON.stringify(fromDataInsightsToDigitalProductsFaqJsonLd)}
+          </script>
+        )}
+        {isHowArtificialIntelligenceWorksArticle && (
+          <script type="application/ld+json">
+            {JSON.stringify(howArtificialIntelligenceWorksFaqJsonLd)}
           </script>
         )}
         {isArtificialIntelligenceBeginnersArticle && (
@@ -593,6 +639,10 @@ export default function BlogDetailPage() {
               <DataScienceBeginnersGuideArticle />
             ) : isDataScienceVsFullStackDevelopmentArticle ? (
               <DataScienceVsFullStackDevelopmentArticle />
+            ) : isFromDataInsightsToDigitalProductsArticle ? (
+              <FromDataInsightsToDigitalProductsArticle />
+            ) : isHowArtificialIntelligenceWorksArticle ? (
+              <HowArtificialIntelligenceWorksArticle />
             ) : isYourFirstPythonProgramArticle ? (
               <YourFirstPythonProgramArticle />
             ) : isZeroToHeroArticle ? (
