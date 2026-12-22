@@ -113,7 +113,6 @@ export default function ShortTermItTrainingWhitefieldArticle() {
         <li>Improving knowledge of software and business tools.</li>
         <li>Exploring programming for the first time.</li>
         <li>Learning data analysis and reporting.</li>
-        <li>Understanding cloud or cybersecurity fundamentals.</li>
         <li>Adding technical knowledge to an existing qualification.</li>
         <li>Preparing for further specialised learning.</li>
       </ul>
@@ -255,27 +254,6 @@ export default function ShortTermItTrainingWhitefieldArticle() {
         Azure. Confirm which services and practical exercises are included.
       </p>
 
-      <h3>F. Cybersecurity</h3>
-
-      <p>
-        Cybersecurity focuses on protecting systems, networks and information.
-      </p>
-
-      <p>A beginner-oriented learning path may introduce:</p>
-
-      <ul>
-        <li>Computer and networking fundamentals</li>
-        <li>Operating-system concepts</li>
-        <li>Security principles</li>
-        <li>Authentication and access control</li>
-        <li>Basic security awareness</li>
-        <li>Supervised practical exercises</li>
-      </ul>
-
-      <p>
-        Advanced cybersecurity skills require additional practice and a strong
-        understanding of networking and operating systems.
-      </p>
 
       <h2>3. What Does Job-Oriented IT Training Actually Mean?</h2>
 
@@ -447,11 +425,6 @@ export default function ShortTermItTrainingWhitefieldArticle() {
             <td>Networking and operating-system basics</td>
           </tr>
           <tr>
-            <td>Learning digital security</td>
-            <td>Cybersecurity</td>
-            <td>Networking and security fundamentals</td>
-          </tr>
-          <tr>
             <td>Using AI tools productively</td>
             <td>Generative AI and Prompt Engineering</td>
             <td>Digital literacy and clear communication</td>
@@ -604,10 +577,6 @@ export default function ShortTermItTrainingWhitefieldArticle() {
             <tr>
               <td>Cloud Computing</td>
               <td>Basic cloud storage exercise</td>
-            </tr>
-            <tr>
-              <td>Cybersecurity</td>
-              <td>Sample log analysis</td>
             </tr>
             <tr>
               <td>Generative AI</td>

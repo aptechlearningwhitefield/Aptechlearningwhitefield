@@ -754,7 +754,7 @@ export default function CareerSwitchToItBeginnersGuideArticle() {
       <p>
         Aptech Learning Whitefield lists technology programmes covering areas
         such as AI and Machine Learning, Data Science, Data Analytics and Power
-        BI, Python Programming, Cybersecurity, Full Stack Development, Cloud
+        BI, Python Programming, Full Stack Development, Cloud
         Computing and Microsoft Technologies.
       </p>
 
