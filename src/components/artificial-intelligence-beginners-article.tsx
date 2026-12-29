@@ -12,7 +12,7 @@ const internalLinks: Record<string, string> = {
   "basic computer course in whitefield": `/courses${BLOG_UTM}`,
   "computer course for beginners": `/courses${BLOG_UTM}`,
   "it for beginners course": `/courses${BLOG_UTM}`,
-  "which computer course is best after 12th": `/blogs/which-computer-course-is-best-after-12th${BLOG_UTM}`,
+  "which computer course is best after 12th": `/blogs/which-computer-course-is-best-after-12th-guide${BLOG_UTM}`,
   "computer institute in whitefield": `/contact${BLOG_UTM}`,
   "computer training institute in whitefield bangalore": `/contact${BLOG_UTM}`,
   "computer classes in whitefield": `/courses${BLOG_UTM}`,

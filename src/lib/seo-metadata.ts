@@ -65,6 +65,8 @@ export const courseSeoKeywords: Record<string, string> = {
 };
 
 export const blogSeoKeywords: Record<string, string> = {
+  "which-computer-course-is-best-after-12th-guide":
+    "which computer course is best after 12th, best it course after bcom, can non it graduate learn data science, best course for career switch to it, python vs java which to learn first, computer course for beginners, basic computer course in whitefield, it for beginners course, computer institute in whitefield, computer training institute in whitefield bangalore, IT education, Computer fundamentals, Programming fundamentals, Python programming, Java programming, Data Science, Artificial Intelligence, Technology learning, Beginner IT skills, Career transition into technology",
   "how-artificial-intelligence-works-beginners-guide":
     "artificial intelligence course in bangalore, artificial intelligence, AI basics, machine learning, AI learning",
   "from-data-insights-to-digital-products":
@@ -339,6 +341,17 @@ export const courseSeoMetadata: Record<string, CourseSEOMetadata> = {
 };
 
 export const blogSeoMetadata: Record<string, CourseSEOMetadata> = {
+  "which-computer-course-is-best-after-12th-guide": {
+    title: "Which Computer Course Is Best After 12th? A Clear Guide",
+    description:
+      "Choosing a computer course after 12th? Compare IT paths, explore Python and data science options, and learn what to check before selecting a programme.",
+    ogTitle: "After 12th: How to Choose Your First IT Learning Path",
+    ogDescription:
+      "School leavers and graduates can compare technology paths, explore practical interests and identify useful questions before choosing an IT course.",
+    twitterTitle: "Not Sure Which IT Course to Choose After 12th?",
+    twitterDescription:
+      "Explore beginner IT options, compare technology interests and understand what to check before choosing a suitable course after school or graduation.",
+  },
   "data-science-business-questions": {
     title: "Data Science Course in Whitefield: Learn to Work with Data",
     description:

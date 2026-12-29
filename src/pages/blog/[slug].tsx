@@ -33,6 +33,7 @@ import DataScienceBeginnersGuideArticle from "../../components/data-science-begi
 import DataScienceVsFullStackDevelopmentArticle from "../../components/data-science-vs-full-stack-development-article";
 import FromDataInsightsToDigitalProductsArticle from "../../components/from-data-insights-to-digital-products-article";
 import HowArtificialIntelligenceWorksArticle from "../../components/how-artificial-intelligence-works-article";
+import WhichComputerCourseIsBestAfter12thGuideArticle from "../../components/which-computer-course-is-best-after-12th-guide-article";
 import YourFirstPythonProgramArticle from "../../components/your-first-python-program-article";
 import ArtificialIntelligenceBeginnersArticle from "../../components/artificial-intelligence-beginners-article";
 import First30DaysTechnologyArticle from "../../components/first-30-days-technology-article";
@@ -43,6 +44,7 @@ import DataScienceBusinessQuestionsArticle from "../../components/data-science-b
 import { dataScienceVsFullStackDevelopmentFaqs } from "../../lib/data-science-vs-full-stack-development-faqs";
 import { fromDataInsightsToDigitalProductsFaqs } from "../../lib/from-data-insights-to-digital-products-faqs";
 import { howArtificialIntelligenceWorksFaqs } from "../../lib/how-artificial-intelligence-works-faqs";
+import { whichComputerCourseIsBestAfter12thGuideFaqs } from "../../lib/which-computer-course-is-best-after-12th-guide-faqs";
 import { dataScienceBeginnersGuideFaqs } from "../../lib/data-science-beginners-guide-faqs";
 import { yourFirstPythonProgramFaqs } from "../../lib/your-first-python-program-faqs";
 import { zeroToHeroFaqs } from "../../lib/zero-to-hero-faqs";
@@ -175,6 +177,8 @@ export default function BlogDetailPage() {
     post.slug === "from-data-insights-to-digital-products";
   const isHowArtificialIntelligenceWorksArticle =
     post.slug === "how-artificial-intelligence-works-beginners-guide";
+  const isWhichComputerCourseIsBestAfter12thGuideArticle =
+    post.slug === "which-computer-course-is-best-after-12th-guide";
   const isYourFirstPythonProgramArticle =
     post.slug === "your-first-python-program";
   const isZeroToHeroArticle =
@@ -209,6 +213,8 @@ export default function BlogDetailPage() {
     ? `${site}/assets/blog-images/from-data-insights-to-digital-products/data-science-raw-data-to-business-insights.png`
     : isHowArtificialIntelligenceWorksArticle
     ? `${site}/assets/blog-images/how-artificial-intelligence-works/artificial-intelligence-everyday-life-beginners.png`
+    : isWhichComputerCourseIsBestAfter12thGuideArticle
+    ? `${site}/assets/blog-images/which-computer-course-is-best-after-12th/computer-courses-after-12th-student-learning.webp`
     : isDataScienceBeginnersGuideArticle
     ? `${site}/assets/blog-images/confusing-data-to-clear-insights_pic/raw-data-to-organised-dataset-data-science.png`
     : isYourFirstPythonProgramArticle
@@ -355,6 +361,18 @@ export default function BlogDetailPage() {
       },
     })),
   };
+  const whichComputerCourseIsBestAfter12thGuideFaqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: whichComputerCourseIsBestAfter12thGuideFaqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.q,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: faq.a,
+      },
+    })),
+  };
   const artificialIntelligenceBeginnersFaqJsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -469,6 +487,11 @@ export default function BlogDetailPage() {
         {isHowArtificialIntelligenceWorksArticle && (
           <script type="application/ld+json">
             {JSON.stringify(howArtificialIntelligenceWorksFaqJsonLd)}
+          </script>
+        )}
+        {isWhichComputerCourseIsBestAfter12thGuideArticle && (
+          <script type="application/ld+json">
+            {JSON.stringify(whichComputerCourseIsBestAfter12thGuideFaqJsonLd)}
           </script>
         )}
         {isArtificialIntelligenceBeginnersArticle && (
@@ -643,6 +666,8 @@ export default function BlogDetailPage() {
               <FromDataInsightsToDigitalProductsArticle />
             ) : isHowArtificialIntelligenceWorksArticle ? (
               <HowArtificialIntelligenceWorksArticle />
+            ) : isWhichComputerCourseIsBestAfter12thGuideArticle ? (
+              <WhichComputerCourseIsBestAfter12thGuideArticle />
             ) : isYourFirstPythonProgramArticle ? (
               <YourFirstPythonProgramArticle />
             ) : isZeroToHeroArticle ? (
