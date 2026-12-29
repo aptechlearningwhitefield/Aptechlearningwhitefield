@@ -59,7 +59,7 @@ export default function WhichComputerCourseBestAfter12thArticle() {
       </p>
       <p>
         If you are searching for{" "}
-        <a href="https://www.aptechwhitefield.com/schools-colleges?utm_source=website&utm_medium=backlink&utm_campaign=organic">
+        <a href="https://www.aptechwhitefield.com/blogs/which-computer-course-is-best-after-12th-guide?utm_source=website&utm_medium=backlink&utm_campaign=organic">
           which computer course is best after 12th
         </a>
         , this guide will help you compare technology learning areas, understand
