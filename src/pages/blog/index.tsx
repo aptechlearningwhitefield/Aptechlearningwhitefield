@@ -14,6 +14,8 @@ const categoryColors: Record<string, string> = {
   "IT Training": "bg-cyan-50 text-cyan-700",
 };
 const blogCoverImages: Record<string, string> = {
+  "beginner-roadmap-computer-skills-it-learning":
+    "/assets/blog-images/a-beginner-roadmap-to-computer-skills/beginner-computer-skills-learning-classroom.png",
   "which-computer-course-is-best-after-12th-guide":
     "/assets/blog-images/which-computer-course-is-best-after-12th/computer-courses-after-12th-student-learning.webp",
   "how-artificial-intelligence-works-beginners-guide":

@@ -65,6 +65,8 @@ export const courseSeoKeywords: Record<string, string> = {
 };
 
 export const blogSeoKeywords: Record<string, string> = {
+  "beginner-roadmap-computer-skills-it-learning":
+    "computer course for beginners, it for beginners course, basic computer course in whitefield, computer institute in whitefield, computer classes in whitefield, it training institute near itpl, Computer fundamentals, Digital literacy, Programming basics, IT education, Software development, Data Science fundamentals, Artificial Intelligence, Technology learning, Computer applications, Logical thinking",
   "which-computer-course-is-best-after-12th-guide":
     "which computer course is best after 12th, best it course after bcom, can non it graduate learn data science, best course for career switch to it, python vs java which to learn first, computer course for beginners, basic computer course in whitefield, it for beginners course, computer institute in whitefield, computer training institute in whitefield bangalore, IT education, Computer fundamentals, Programming fundamentals, Python programming, Java programming, Data Science, Artificial Intelligence, Technology learning, Beginner IT skills, Career transition into technology",
   "how-artificial-intelligence-works-beginners-guide":
@@ -341,6 +343,17 @@ export const courseSeoMetadata: Record<string, CourseSEOMetadata> = {
 };
 
 export const blogSeoMetadata: Record<string, CourseSEOMetadata> = {
+  "beginner-roadmap-computer-skills-it-learning": {
+    title: "Computer Course for Beginners: Your First IT Learning Guide",
+    description:
+      "Explore computer basics, programming and modern IT learning paths. Understand what beginners should learn and how to evaluate a suitable computer course.",
+    ogTitle: "New to Technology? Understand the Skills Behind IT",
+    ogDescription:
+      "Discover how computer fundamentals connect with programming, data and AI. Explore the learning stages that can help beginners understand the world of IT.",
+    twitterTitle: "Your First Steps into the World of Computers",
+    twitterDescription:
+      "Unsure where to begin with technology? Explore essential computer concepts and understand how different IT learning directions build on the basics.",
+  },
   "which-computer-course-is-best-after-12th-guide": {
     title: "Which Computer Course Is Best After 12th? A Clear Guide",
     description:
