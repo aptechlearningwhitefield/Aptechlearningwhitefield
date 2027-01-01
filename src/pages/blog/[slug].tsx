@@ -34,6 +34,7 @@ import DataScienceVsFullStackDevelopmentArticle from "../../components/data-scie
 import FromDataInsightsToDigitalProductsArticle from "../../components/from-data-insights-to-digital-products-article";
 import HowArtificialIntelligenceWorksArticle from "../../components/how-artificial-intelligence-works-article";
 import WhichComputerCourseIsBestAfter12thGuideArticle from "../../components/which-computer-course-is-best-after-12th-guide-article";
+import ABeginnerRoadmapToComputerSkillsArticle from "../../components/a-beginner-roadmap-to-computer-skills-article";
 import YourFirstPythonProgramArticle from "../../components/your-first-python-program-article";
 import ArtificialIntelligenceBeginnersArticle from "../../components/artificial-intelligence-beginners-article";
 import First30DaysTechnologyArticle from "../../components/first-30-days-technology-article";
@@ -45,6 +46,7 @@ import { dataScienceVsFullStackDevelopmentFaqs } from "../../lib/data-science-vs
 import { fromDataInsightsToDigitalProductsFaqs } from "../../lib/from-data-insights-to-digital-products-faqs";
 import { howArtificialIntelligenceWorksFaqs } from "../../lib/how-artificial-intelligence-works-faqs";
 import { whichComputerCourseIsBestAfter12thGuideFaqs } from "../../lib/which-computer-course-is-best-after-12th-guide-faqs";
+import { aBeginnerRoadmapToComputerSkillsFaqs } from "../../lib/a-beginner-roadmap-to-computer-skills-faqs";
 import { dataScienceBeginnersGuideFaqs } from "../../lib/data-science-beginners-guide-faqs";
 import { yourFirstPythonProgramFaqs } from "../../lib/your-first-python-program-faqs";
 import { zeroToHeroFaqs } from "../../lib/zero-to-hero-faqs";
@@ -179,6 +181,8 @@ export default function BlogDetailPage() {
     post.slug === "how-artificial-intelligence-works-beginners-guide";
   const isWhichComputerCourseIsBestAfter12thGuideArticle =
     post.slug === "which-computer-course-is-best-after-12th-guide";
+  const isABeginnerRoadmapToComputerSkillsArticle =
+    post.slug === "beginner-roadmap-computer-skills-it-learning";
   const isYourFirstPythonProgramArticle =
     post.slug === "your-first-python-program";
   const isZeroToHeroArticle =
@@ -215,6 +219,8 @@ export default function BlogDetailPage() {
     ? `${site}/assets/blog-images/how-artificial-intelligence-works/artificial-intelligence-everyday-life-beginners.png`
     : isWhichComputerCourseIsBestAfter12thGuideArticle
     ? `${site}/assets/blog-images/which-computer-course-is-best-after-12th/computer-courses-after-12th-student-learning.webp`
+    : isABeginnerRoadmapToComputerSkillsArticle
+    ? `${site}/assets/blog-images/a-beginner-roadmap-to-computer-skills/beginner-computer-skills-learning-classroom.png`
     : isDataScienceBeginnersGuideArticle
     ? `${site}/assets/blog-images/confusing-data-to-clear-insights_pic/raw-data-to-organised-dataset-data-science.png`
     : isYourFirstPythonProgramArticle
@@ -373,6 +379,18 @@ export default function BlogDetailPage() {
       },
     })),
   };
+  const aBeginnerRoadmapToComputerSkillsFaqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: aBeginnerRoadmapToComputerSkillsFaqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.q,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: faq.a,
+      },
+    })),
+  };
   const artificialIntelligenceBeginnersFaqJsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -492,6 +510,11 @@ export default function BlogDetailPage() {
         {isWhichComputerCourseIsBestAfter12thGuideArticle && (
           <script type="application/ld+json">
             {JSON.stringify(whichComputerCourseIsBestAfter12thGuideFaqJsonLd)}
+          </script>
+        )}
+        {isABeginnerRoadmapToComputerSkillsArticle && (
+          <script type="application/ld+json">
+            {JSON.stringify(aBeginnerRoadmapToComputerSkillsFaqJsonLd)}
           </script>
         )}
         {isArtificialIntelligenceBeginnersArticle && (
@@ -668,6 +691,8 @@ export default function BlogDetailPage() {
               <HowArtificialIntelligenceWorksArticle />
             ) : isWhichComputerCourseIsBestAfter12thGuideArticle ? (
               <WhichComputerCourseIsBestAfter12thGuideArticle />
+            ) : isABeginnerRoadmapToComputerSkillsArticle ? (
+              <ABeginnerRoadmapToComputerSkillsArticle />
             ) : isYourFirstPythonProgramArticle ? (
               <YourFirstPythonProgramArticle />
             ) : isZeroToHeroArticle ? (
@@ -802,6 +827,25 @@ export default function BlogDetailPage() {
                   </div>
                 </div>
               </div>
+            )}
+            {!isABeginnerRoadmapToComputerSkillsArticle && (
+              <aside className="mt-10 rounded-xl border border-blue-200 bg-blue-50 p-6">
+                <p className="font-semibold text-slate-900">
+                  New to technology? Start with the beginner computer skills
+                  roadmap.
+                </p>
+                <p className="mt-2 text-slate-700">
+                  Explore computer fundamentals, programming, Data Science and
+                  Artificial Intelligence before choosing your first IT learning
+                  direction.
+                </p>
+                <Link
+                  to={`/blogs/beginner-roadmap-computer-skills-it-learning?utm_source=website&utm_medium=backlink&utm_campaign=organic`}
+                  className="mt-4 inline-flex font-semibold text-blue-700 underline"
+                >
+                  Explore A Beginner’s Roadmap to Computer Skills
+                </Link>
+              </aside>
             )}
           </div>
         </section>
